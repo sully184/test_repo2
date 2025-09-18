@@ -1,0 +1,1820 @@
+[0.000000] (-) TimerEvent: {}
+[0.002388] (robot_bringup) JobQueued: {'identifier': 'robot_bringup', 'dependencies': OrderedDict()}
+[0.002463] (robot_description) JobQueued: {'identifier': 'robot_description', 'dependencies': OrderedDict()}
+[0.002588] (robot_gazebo) JobQueued: {'identifier': 'robot_gazebo', 'dependencies': OrderedDict()}
+[0.002673] (sllidar_ros2) JobQueued: {'identifier': 'sllidar_ros2', 'dependencies': OrderedDict()}
+[0.002767] (robot_bringup) JobStarted: {'identifier': 'robot_bringup'}
+[0.099459] (-) TimerEvent: {}
+[0.200153] (-) TimerEvent: {}
+[0.257712] (robot_description) JobStarted: {'identifier': 'robot_description'}
+[0.299090] (robot_gazebo) JobStarted: {'identifier': 'robot_gazebo'}
+[0.300280] (-) TimerEvent: {}
+[0.319210] (sllidar_ros2) JobStarted: {'identifier': 'sllidar_ros2'}
+[0.400535] (-) TimerEvent: {}
+[0.501013] (-) TimerEvent: {}
+[0.601544] (-) TimerEvent: {}
+[0.702101] (-) TimerEvent: {}
+[0.802788] (-) TimerEvent: {}
+[0.903568] (-) TimerEvent: {}
+[1.004163] (-) TimerEvent: {}
+[1.104943] (-) TimerEvent: {}
+[1.125726] (robot_description) JobProgress: {'identifier': 'robot_description', 'progress': 'cmake'}
+[1.205238] (-) TimerEvent: {}
+[1.293616] (robot_description) Command: {'cmd': ['/usr/bin/cmake', '/home/daemon888/my_ros2_ws/src/robot_description', '-DCMAKE_INSTALL_PREFIX=/home/daemon888/my_ros2_ws/install/robot_description'], 'cwd': '/home/daemon888/my_ros2_ws/build/robot_description', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'daemon888'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('WT_PROFILE_ID', '{4ff56d04-d9cf-57ea-bae2-ad396374e7e3}'), ('HOME', '/home/daemon888'), ('OLDPWD', '/home/daemon888'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/daemon888/my_ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'daemon888'), ('NAME', 'DESKTOP-JP8TD69'), ('WSL_INTEROP', '/run/WSL/144_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files (x86)/Cuminas/Document Express DjVu Plug-in/:/mnt/c/Program Files (x86)/VMware/VMware Player/bin/:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/dotnet/:/mnt/c/sqlite3:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Program Files/CMake/bin:/mnt/c/ProgramData/chocolatey/lib/winlibs/tools/mingw64/bin:/mnt/c/Program Files/Meson/:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files (x86)/GTK2-Runtime/bin:/mnt/c/Program Files/Conan/conan:/mnt/c/Users/admin/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/admin/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/MinGW/bin:/mnt/c/msys64/ucrt64/bin:/mnt/c/Users/admin/AppData/Local/Microsoft/WinGet/Packages/Genivia.ugrep_Microsoft.Winget.Source_8wekyb3d8bbwe:/mnt/c/Users/admin/AppData/Local/Microsoft/WinGet/Packages/ezwinports.make_Microsoft.Winget.Source_8wekyb3d8bbwe/bin:/mnt/c/Program Files (x86)/Dr. Memory/bin/:/mnt/c/Users/admin/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0/LocalCache/local-packages/Python311/Scripts:/mnt/c/Program Files/Git/usr/bin/vim.exe:/mnt/c/ProgramData/mingw64/mingw64/bin:/snap/bin'), ('WT_SESSION', 'b99c76a9-1081-436c-a27a-b49a16fa3864'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/daemon888/my_ros2_ws/install/sllidar_ros2:/home/daemon888/my_ros2_ws/install/robot_gazebo:/home/daemon888/my_ros2_ws/install/robot_description:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/daemon888/my_ros2_ws/build/robot_description'), ('TURTLEBOT3_MODEL', 'waffle'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/daemon888/my_ros2_ws/build/robot_bringup:/home/daemon888/my_ros2_ws/install/robot_bringup/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/daemon888/my_ros2_ws/install/sllidar_ros2:/home/daemon888/my_ros2_ws/install/robot_gazebo:/home/daemon888/my_ros2_ws/install/robot_description:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble'), ('WSLENV', 'WT_SESSION:WT_PROFILE_ID:')]), 'shell': False}
+[1.305648] (-) TimerEvent: {}
+[1.356338] (robot_gazebo) JobProgress: {'identifier': 'robot_gazebo', 'progress': 'cmake'}
+[1.406097] (-) TimerEvent: {}
+[1.450506] (robot_gazebo) Command: {'cmd': ['/usr/bin/cmake', '/home/daemon888/my_ros2_ws/src/robot_gazebo', '-DCMAKE_INSTALL_PREFIX=/home/daemon888/my_ros2_ws/install/robot_gazebo'], 'cwd': '/home/daemon888/my_ros2_ws/build/robot_gazebo', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'daemon888'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('WT_PROFILE_ID', '{4ff56d04-d9cf-57ea-bae2-ad396374e7e3}'), ('HOME', '/home/daemon888'), ('OLDPWD', '/home/daemon888'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/daemon888/my_ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'daemon888'), ('NAME', 'DESKTOP-JP8TD69'), ('WSL_INTEROP', '/run/WSL/144_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files (x86)/Cuminas/Document Express DjVu Plug-in/:/mnt/c/Program Files (x86)/VMware/VMware Player/bin/:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/dotnet/:/mnt/c/sqlite3:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Program Files/CMake/bin:/mnt/c/ProgramData/chocolatey/lib/winlibs/tools/mingw64/bin:/mnt/c/Program Files/Meson/:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files (x86)/GTK2-Runtime/bin:/mnt/c/Program Files/Conan/conan:/mnt/c/Users/admin/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/admin/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/MinGW/bin:/mnt/c/msys64/ucrt64/bin:/mnt/c/Users/admin/AppData/Local/Microsoft/WinGet/Packages/Genivia.ugrep_Microsoft.Winget.Source_8wekyb3d8bbwe:/mnt/c/Users/admin/AppData/Local/Microsoft/WinGet/Packages/ezwinports.make_Microsoft.Winget.Source_8wekyb3d8bbwe/bin:/mnt/c/Program Files (x86)/Dr. Memory/bin/:/mnt/c/Users/admin/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0/LocalCache/local-packages/Python311/Scripts:/mnt/c/Program Files/Git/usr/bin/vim.exe:/mnt/c/ProgramData/mingw64/mingw64/bin:/snap/bin'), ('WT_SESSION', 'b99c76a9-1081-436c-a27a-b49a16fa3864'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/daemon888/my_ros2_ws/install/sllidar_ros2:/home/daemon888/my_ros2_ws/install/robot_gazebo:/home/daemon888/my_ros2_ws/install/robot_description:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/daemon888/my_ros2_ws/build/robot_gazebo'), ('TURTLEBOT3_MODEL', 'waffle'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/daemon888/my_ros2_ws/build/robot_bringup:/home/daemon888/my_ros2_ws/install/robot_bringup/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/daemon888/my_ros2_ws/install/sllidar_ros2:/home/daemon888/my_ros2_ws/install/robot_gazebo:/home/daemon888/my_ros2_ws/install/robot_description:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble'), ('WSLENV', 'WT_SESSION:WT_PROFILE_ID:')]), 'shell': False}
+[1.470104] (sllidar_ros2) JobProgress: {'identifier': 'sllidar_ros2', 'progress': 'cmake'}
+[1.506752] (-) TimerEvent: {}
+[1.600105] (sllidar_ros2) Command: {'cmd': ['/usr/bin/cmake', '/home/daemon888/my_ros2_ws/src/sllidar_ros2', '-DCMAKE_INSTALL_PREFIX=/home/daemon888/my_ros2_ws/install/sllidar_ros2'], 'cwd': '/home/daemon888/my_ros2_ws/build/sllidar_ros2', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'daemon888'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('WT_PROFILE_ID', '{4ff56d04-d9cf-57ea-bae2-ad396374e7e3}'), ('HOME', '/home/daemon888'), ('OLDPWD', '/home/daemon888'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/daemon888/my_ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'daemon888'), ('NAME', 'DESKTOP-JP8TD69'), ('WSL_INTEROP', '/run/WSL/144_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files (x86)/Cuminas/Document Express DjVu Plug-in/:/mnt/c/Program Files (x86)/VMware/VMware Player/bin/:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/dotnet/:/mnt/c/sqlite3:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Program Files/CMake/bin:/mnt/c/ProgramData/chocolatey/lib/winlibs/tools/mingw64/bin:/mnt/c/Program Files/Meson/:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files (x86)/GTK2-Runtime/bin:/mnt/c/Program Files/Conan/conan:/mnt/c/Users/admin/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/admin/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/MinGW/bin:/mnt/c/msys64/ucrt64/bin:/mnt/c/Users/admin/AppData/Local/Microsoft/WinGet/Packages/Genivia.ugrep_Microsoft.Winget.Source_8wekyb3d8bbwe:/mnt/c/Users/admin/AppData/Local/Microsoft/WinGet/Packages/ezwinports.make_Microsoft.Winget.Source_8wekyb3d8bbwe/bin:/mnt/c/Program Files (x86)/Dr. Memory/bin/:/mnt/c/Users/admin/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0/LocalCache/local-packages/Python311/Scripts:/mnt/c/Program Files/Git/usr/bin/vim.exe:/mnt/c/ProgramData/mingw64/mingw64/bin:/snap/bin'), ('WT_SESSION', 'b99c76a9-1081-436c-a27a-b49a16fa3864'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/daemon888/my_ros2_ws/install/sllidar_ros2:/home/daemon888/my_ros2_ws/install/robot_gazebo:/home/daemon888/my_ros2_ws/install/robot_description:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/daemon888/my_ros2_ws/build/sllidar_ros2'), ('TURTLEBOT3_MODEL', 'waffle'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/daemon888/my_ros2_ws/build/robot_bringup:/home/daemon888/my_ros2_ws/install/robot_bringup/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/daemon888/my_ros2_ws/install/sllidar_ros2:/home/daemon888/my_ros2_ws/install/robot_gazebo:/home/daemon888/my_ros2_ws/install/robot_description:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble'), ('WSLENV', 'WT_SESSION:WT_PROFILE_ID:')]), 'shell': False}
+[1.610650] (-) TimerEvent: {}
+[1.712468] (-) TimerEvent: {}
+[1.817546] (-) TimerEvent: {}
+[1.918947] (-) TimerEvent: {}
+[2.020096] (-) TimerEvent: {}
+[2.121184] (-) TimerEvent: {}
+[2.222156] (-) TimerEvent: {}
+[2.322685] (-) TimerEvent: {}
+[2.423281] (-) TimerEvent: {}
+[2.523820] (-) TimerEvent: {}
+[2.624357] (-) TimerEvent: {}
+[2.724901] (-) TimerEvent: {}
+[2.825625] (-) TimerEvent: {}
+[2.926774] (-) TimerEvent: {}
+[3.028128] (-) TimerEvent: {}
+[3.128939] (-) TimerEvent: {}
+[3.230081] (-) TimerEvent: {}
+[3.331353] (-) TimerEvent: {}
+[3.432781] (-) TimerEvent: {}
+[3.533958] (-) TimerEvent: {}
+[3.634973] (-) TimerEvent: {}
+[3.736282] (-) TimerEvent: {}
+[3.810902] (sllidar_ros2) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[3.830819] (robot_description) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[3.832300] (robot_gazebo) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[3.836565] (-) TimerEvent: {}
+[3.937880] (-) TimerEvent: {}
+[4.039080] (-) TimerEvent: {}
+[4.139870] (-) TimerEvent: {}
+[4.242795] (-) TimerEvent: {}
+[4.343682] (-) TimerEvent: {}
+[4.444647] (-) TimerEvent: {}
+[4.547210] (-) TimerEvent: {}
+[4.647722] (-) TimerEvent: {}
+[4.748432] (-) TimerEvent: {}
+[4.849822] (-) TimerEvent: {}
+[4.951802] (-) TimerEvent: {}
+[5.052889] (-) TimerEvent: {}
+[5.153673] (-) TimerEvent: {}
+[5.175569] (robot_description) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[5.184086] (robot_gazebo) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[5.185326] (sllidar_ros2) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[5.254043] (-) TimerEvent: {}
+[5.355405] (-) TimerEvent: {}
+[5.456788] (-) TimerEvent: {}
+[5.558464] (-) TimerEvent: {}
+[5.659842] (-) TimerEvent: {}
+[5.696966] (sllidar_ros2) StdoutLine: {'line': b'-- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[5.706620] (robot_gazebo) StdoutLine: {'line': b'-- Found gazebo_ros: 3.9.0 (/opt/ros/humble/share/gazebo_ros/cmake)\n'}
+[5.716813] (robot_description) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[5.760297] (-) TimerEvent: {}
+[5.861418] (-) TimerEvent: {}
+[5.962521] (-) TimerEvent: {}
+[6.063199] (-) TimerEvent: {}
+[6.163993] (-) TimerEvent: {}
+[6.265359] (-) TimerEvent: {}
+[6.366697] (-) TimerEvent: {}
+[6.467543] (-) TimerEvent: {}
+[6.568863] (-) TimerEvent: {}
+[6.670053] (-) TimerEvent: {}
+[6.774311] (-) TimerEvent: {}
+[6.875623] (-) TimerEvent: {}
+[6.977093] (-) TimerEvent: {}
+[7.078284] (-) TimerEvent: {}
+[7.179611] (-) TimerEvent: {}
+[7.280696] (-) TimerEvent: {}
+[7.382153] (-) TimerEvent: {}
+[7.483673] (-) TimerEvent: {}
+[7.585110] (-) TimerEvent: {}
+[7.601796] (robot_description) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[7.626900] (robot_description) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[7.685579] (-) TimerEvent: {}
+[7.718301] (robot_description) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[7.785946] (-) TimerEvent: {}
+[7.887186] (robot_description) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[7.888097] (-) TimerEvent: {}
+[7.989287] (-) TimerEvent: {}
+[8.090535] (-) TimerEvent: {}
+[8.192097] (-) TimerEvent: {}
+[8.293254] (-) TimerEvent: {}
+[8.394571] (-) TimerEvent: {}
+[8.463855] (robot_description) StdoutLine: {'line': b'-- Configuring done\n'}
+[8.494941] (-) TimerEvent: {}
+[8.596213] (-) TimerEvent: {}
+[8.697039] (-) TimerEvent: {}
+[8.798354] (-) TimerEvent: {}
+[8.899926] (-) TimerEvent: {}
+[9.001185] (-) TimerEvent: {}
+[9.102440] (-) TimerEvent: {}
+[9.203744] (-) TimerEvent: {}
+[9.304431] (-) TimerEvent: {}
+[9.405246] (-) TimerEvent: {}
+[9.506500] (-) TimerEvent: {}
+[9.607859] (-) TimerEvent: {}
+[9.708884] (-) TimerEvent: {}
+[9.750631] (robot_bringup) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--uninstall', '--editable', '--build-directory', '/home/daemon888/my_ros2_ws/build/robot_bringup/build'], 'cwd': '/home/daemon888/my_ros2_ws/build/robot_bringup', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'daemon888', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'WT_PROFILE_ID': '{4ff56d04-d9cf-57ea-bae2-ad396374e7e3}', 'HOME': '/home/daemon888', 'OLDPWD': '/home/daemon888', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'WSL_DISTRO_NAME': 'Ubuntu-22.04', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/daemon888/my_ros2_ws/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'daemon888', 'NAME': 'DESKTOP-JP8TD69', 'WSL_INTEROP': '/run/WSL/144_interop', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files (x86)/Cuminas/Document Express DjVu Plug-in/:/mnt/c/Program Files (x86)/VMware/VMware Player/bin/:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/dotnet/:/mnt/c/sqlite3:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Program Files/CMake/bin:/mnt/c/ProgramData/chocolatey/lib/winlibs/tools/mingw64/bin:/mnt/c/Program Files/Meson/:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files (x86)/GTK2-Runtime/bin:/mnt/c/Program Files/Conan/conan:/mnt/c/Users/admin/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/admin/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/MinGW/bin:/mnt/c/msys64/ucrt64/bin:/mnt/c/Users/admin/AppData/Local/Microsoft/WinGet/Packages/Genivia.ugrep_Microsoft.Winget.Source_8wekyb3d8bbwe:/mnt/c/Users/admin/AppData/Local/Microsoft/WinGet/Packages/ezwinports.make_Microsoft.Winget.Source_8wekyb3d8bbwe/bin:/mnt/c/Program Files (x86)/Dr. Memory/bin/:/mnt/c/Users/admin/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0/LocalCache/local-packages/Python311/Scripts:/mnt/c/Program Files/Git/usr/bin/vim.exe:/mnt/c/ProgramData/mingw64/mingw64/bin:/snap/bin', 'WT_SESSION': 'b99c76a9-1081-436c-a27a-b49a16fa3864', 'XDG_RUNTIME_DIR': '/run/user/1000/', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'RMW_IMPLEMENTATION': 'rmw_cyclonedds_cpp', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'AMENT_PREFIX_PATH': '/home/daemon888/my_ros2_ws/install/sllidar_ros2:/home/daemon888/my_ros2_ws/install/robot_gazebo:/home/daemon888/my_ros2_ws/install/robot_description:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'PWD': '/home/daemon888/my_ros2_ws/build/robot_bringup', 'TURTLEBOT3_MODEL': 'waffle', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/daemon888/my_ros2_ws/build/robot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/daemon888/my_ros2_ws/install/robot_bringup/lib/python3.10/site-packages:/home/daemon888/my_ros2_ws/build/robot_bringup:/home/daemon888/my_ros2_ws/install/robot_bringup/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'HOSTTYPE': 'x86_64', 'CMAKE_PREFIX_PATH': '/home/daemon888/my_ros2_ws/install/sllidar_ros2:/home/daemon888/my_ros2_ws/install/robot_gazebo:/home/daemon888/my_ros2_ws/install/robot_description', 'WSLENV': 'WT_SESSION:WT_PROFILE_ID:'}, 'shell': False}
+[9.809220] (-) TimerEvent: {}
+[9.910991] (-) TimerEvent: {}
+[10.011648] (-) TimerEvent: {}
+[10.112269] (-) TimerEvent: {}
+[10.212859] (-) TimerEvent: {}
+[10.313506] (-) TimerEvent: {}
+[10.414070] (-) TimerEvent: {}
+[10.438998] (robot_description) StdoutLine: {'line': b'-- Generating done\n'}
+[10.514238] (-) TimerEvent: {}
+[10.514913] (robot_bringup) StdoutLine: {'line': b'running develop\n'}
+[10.557969] (robot_description) StdoutLine: {'line': b'-- Build files have been written to: /home/daemon888/my_ros2_ws/build/robot_description\n'}
+[10.614570] (-) TimerEvent: {}
+[10.716003] (-) TimerEvent: {}
+[10.816557] (-) TimerEvent: {}
+[10.917103] (-) TimerEvent: {}
+[11.017658] (-) TimerEvent: {}
+[11.118236] (-) TimerEvent: {}
+[11.137310] (robot_bringup) StdoutLine: {'line': b'Removing /home/daemon888/my_ros2_ws/install/robot_bringup/lib/python3.10/site-packages/robot-bringup.egg-link (link to .)\n'}
+[11.218625] (-) TimerEvent: {}
+[11.696931] (-) TimerEvent: {}
+[11.701463] (robot_description) CommandEnded: {'returncode': 0}
+[11.716401] (robot_description) JobProgress: {'identifier': 'robot_description', 'progress': 'build'}
+[11.716743] (robot_description) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/daemon888/my_ros2_ws/build/robot_description', '--', '-j4', '-l4'], 'cwd': '/home/daemon888/my_ros2_ws/build/robot_description', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'daemon888'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('WT_PROFILE_ID', '{4ff56d04-d9cf-57ea-bae2-ad396374e7e3}'), ('HOME', '/home/daemon888'), ('OLDPWD', '/home/daemon888'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/daemon888/my_ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'daemon888'), ('NAME', 'DESKTOP-JP8TD69'), ('WSL_INTEROP', '/run/WSL/144_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files (x86)/Cuminas/Document Express DjVu Plug-in/:/mnt/c/Program Files (x86)/VMware/VMware Player/bin/:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/dotnet/:/mnt/c/sqlite3:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Program Files/CMake/bin:/mnt/c/ProgramData/chocolatey/lib/winlibs/tools/mingw64/bin:/mnt/c/Program Files/Meson/:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files (x86)/GTK2-Runtime/bin:/mnt/c/Program Files/Conan/conan:/mnt/c/Users/admin/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/admin/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/MinGW/bin:/mnt/c/msys64/ucrt64/bin:/mnt/c/Users/admin/AppData/Local/Microsoft/WinGet/Packages/Genivia.ugrep_Microsoft.Winget.Source_8wekyb3d8bbwe:/mnt/c/Users/admin/AppData/Local/Microsoft/WinGet/Packages/ezwinports.make_Microsoft.Winget.Source_8wekyb3d8bbwe/bin:/mnt/c/Program Files (x86)/Dr. Memory/bin/:/mnt/c/Users/admin/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0/LocalCache/local-packages/Python311/Scripts:/mnt/c/Program Files/Git/usr/bin/vim.exe:/mnt/c/ProgramData/mingw64/mingw64/bin:/snap/bin'), ('WT_SESSION', 'b99c76a9-1081-436c-a27a-b49a16fa3864'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/daemon888/my_ros2_ws/install/sllidar_ros2:/home/daemon888/my_ros2_ws/install/robot_gazebo:/home/daemon888/my_ros2_ws/install/robot_description:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/daemon888/my_ros2_ws/build/robot_description'), ('TURTLEBOT3_MODEL', 'waffle'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/daemon888/my_ros2_ws/build/robot_bringup:/home/daemon888/my_ros2_ws/install/robot_bringup/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/daemon888/my_ros2_ws/install/sllidar_ros2:/home/daemon888/my_ros2_ws/install/robot_gazebo:/home/daemon888/my_ros2_ws/install/robot_description:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble'), ('WSLENV', 'WT_SESSION:WT_PROFILE_ID:')]), 'shell': False}
+[11.726608] (robot_bringup) CommandEnded: {'returncode': 0}
+[11.739279] (robot_bringup) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/robot_bringup', 'build', '--build-base', '/home/daemon888/my_ros2_ws/build/robot_bringup/build', 'install', '--record', '/home/daemon888/my_ros2_ws/build/robot_bringup/install.log', '--single-version-externally-managed', 'install_data', '--force'], 'cwd': '/home/daemon888/my_ros2_ws/src/robot_bringup', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'daemon888', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib', 'WT_PROFILE_ID': '{4ff56d04-d9cf-57ea-bae2-ad396374e7e3}', 'HOME': '/home/daemon888', 'OLDPWD': '/home/daemon888', 'ROS_PYTHON_VERSION': '3', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'WSL_DISTRO_NAME': 'Ubuntu-22.04', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/daemon888/my_ros2_ws/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'daemon888', 'NAME': 'DESKTOP-JP8TD69', 'WSL_INTEROP': '/run/WSL/144_interop', 'PULSE_SERVER': 'unix:/mnt/wslg/PulseServer', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'TERM': 'xterm-256color', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files (x86)/Cuminas/Document Express DjVu Plug-in/:/mnt/c/Program Files (x86)/VMware/VMware Player/bin/:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/dotnet/:/mnt/c/sqlite3:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Program Files/CMake/bin:/mnt/c/ProgramData/chocolatey/lib/winlibs/tools/mingw64/bin:/mnt/c/Program Files/Meson/:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files (x86)/GTK2-Runtime/bin:/mnt/c/Program Files/Conan/conan:/mnt/c/Users/admin/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/admin/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/MinGW/bin:/mnt/c/msys64/ucrt64/bin:/mnt/c/Users/admin/AppData/Local/Microsoft/WinGet/Packages/Genivia.ugrep_Microsoft.Winget.Source_8wekyb3d8bbwe:/mnt/c/Users/admin/AppData/Local/Microsoft/WinGet/Packages/ezwinports.make_Microsoft.Winget.Source_8wekyb3d8bbwe/bin:/mnt/c/Program Files (x86)/Dr. Memory/bin/:/mnt/c/Users/admin/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0/LocalCache/local-packages/Python311/Scripts:/mnt/c/Program Files/Git/usr/bin/vim.exe:/mnt/c/ProgramData/mingw64/mingw64/bin:/snap/bin', 'WT_SESSION': 'b99c76a9-1081-436c-a27a-b49a16fa3864', 'XDG_RUNTIME_DIR': '/run/user/1000/', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'RMW_IMPLEMENTATION': 'rmw_cyclonedds_cpp', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'AMENT_PREFIX_PATH': '/home/daemon888/my_ros2_ws/install/sllidar_ros2:/home/daemon888/my_ros2_ws/install/robot_gazebo:/home/daemon888/my_ros2_ws/install/robot_description:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble', 'SHELL': '/bin/bash', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'PWD': '/home/daemon888/my_ros2_ws/build/robot_bringup', 'TURTLEBOT3_MODEL': 'waffle', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/daemon888/my_ros2_ws/build/robot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/daemon888/my_ros2_ws/install/robot_bringup/lib/python3.10/site-packages:/home/daemon888/my_ros2_ws/build/robot_bringup:/home/daemon888/my_ros2_ws/install/robot_bringup/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'COLCON': '1', 'WSL2_GUI_APPS_ENABLED': '1', 'HOSTTYPE': 'x86_64', 'CMAKE_PREFIX_PATH': '/home/daemon888/my_ros2_ws/install/sllidar_ros2:/home/daemon888/my_ros2_ws/install/robot_gazebo:/home/daemon888/my_ros2_ws/install/robot_description', 'WSLENV': 'WT_SESSION:WT_PROFILE_ID:'}, 'shell': False}
+[11.797259] (-) TimerEvent: {}
+[11.897742] (-) TimerEvent: {}
+[11.998316] (-) TimerEvent: {}
+[12.098874] (-) TimerEvent: {}
+[12.175665] (robot_description) CommandEnded: {'returncode': 0}
+[12.199143] (-) TimerEvent: {}
+[12.244518] (robot_description) JobProgress: {'identifier': 'robot_description', 'progress': 'install'}
+[12.268440] (robot_description) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/daemon888/my_ros2_ws/build/robot_description'], 'cwd': '/home/daemon888/my_ros2_ws/build/robot_description', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'daemon888'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('WT_PROFILE_ID', '{4ff56d04-d9cf-57ea-bae2-ad396374e7e3}'), ('HOME', '/home/daemon888'), ('OLDPWD', '/home/daemon888'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/daemon888/my_ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'daemon888'), ('NAME', 'DESKTOP-JP8TD69'), ('WSL_INTEROP', '/run/WSL/144_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files (x86)/Cuminas/Document Express DjVu Plug-in/:/mnt/c/Program Files (x86)/VMware/VMware Player/bin/:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/dotnet/:/mnt/c/sqlite3:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Program Files/CMake/bin:/mnt/c/ProgramData/chocolatey/lib/winlibs/tools/mingw64/bin:/mnt/c/Program Files/Meson/:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files (x86)/GTK2-Runtime/bin:/mnt/c/Program Files/Conan/conan:/mnt/c/Users/admin/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/admin/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/MinGW/bin:/mnt/c/msys64/ucrt64/bin:/mnt/c/Users/admin/AppData/Local/Microsoft/WinGet/Packages/Genivia.ugrep_Microsoft.Winget.Source_8wekyb3d8bbwe:/mnt/c/Users/admin/AppData/Local/Microsoft/WinGet/Packages/ezwinports.make_Microsoft.Winget.Source_8wekyb3d8bbwe/bin:/mnt/c/Program Files (x86)/Dr. Memory/bin/:/mnt/c/Users/admin/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0/LocalCache/local-packages/Python311/Scripts:/mnt/c/Program Files/Git/usr/bin/vim.exe:/mnt/c/ProgramData/mingw64/mingw64/bin:/snap/bin'), ('WT_SESSION', 'b99c76a9-1081-436c-a27a-b49a16fa3864'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/daemon888/my_ros2_ws/install/sllidar_ros2:/home/daemon888/my_ros2_ws/install/robot_gazebo:/home/daemon888/my_ros2_ws/install/robot_description:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/daemon888/my_ros2_ws/build/robot_description'), ('TURTLEBOT3_MODEL', 'waffle'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/daemon888/my_ros2_ws/build/robot_bringup:/home/daemon888/my_ros2_ws/install/robot_bringup/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/daemon888/my_ros2_ws/install/sllidar_ros2:/home/daemon888/my_ros2_ws/install/robot_gazebo:/home/daemon888/my_ros2_ws/install/robot_description:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble'), ('WSLENV', 'WT_SESSION:WT_PROFILE_ID:')]), 'shell': False}
+[12.289614] (robot_description) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[12.289966] (robot_description) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[12.290191] (robot_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/ament_index/resource_index/package_run_dependencies/robot_description\n'}
+[12.299262] (-) TimerEvent: {}
+[12.399835] (-) TimerEvent: {}
+[12.419334] (robot_bringup) StdoutLine: {'line': b'running egg_info\n'}
+[12.419840] (robot_bringup) StdoutLine: {'line': b'writing ../../build/robot_bringup/robot_bringup.egg-info/PKG-INFO\n'}
+[12.420208] (robot_bringup) StdoutLine: {'line': b'writing dependency_links to ../../build/robot_bringup/robot_bringup.egg-info/dependency_links.txt\n'}
+[12.420716] (robot_bringup) StdoutLine: {'line': b'writing entry points to ../../build/robot_bringup/robot_bringup.egg-info/entry_points.txt\n'}
+[12.421055] (robot_bringup) StdoutLine: {'line': b'writing requirements to ../../build/robot_bringup/robot_bringup.egg-info/requires.txt\n'}
+[12.421350] (robot_bringup) StdoutLine: {'line': b'writing top-level names to ../../build/robot_bringup/robot_bringup.egg-info/top_level.txt\n'}
+[12.432030] (robot_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/ament_index/resource_index/parent_prefix_path/robot_description\n'}
+[12.500198] (-) TimerEvent: {}
+[12.511332] (robot_bringup) StdoutLine: {'line': b"reading manifest file '../../build/robot_bringup/robot_bringup.egg-info/SOURCES.txt'\n"}
+[12.513155] (robot_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/environment/ament_prefix_path.sh\n'}
+[12.525704] (robot_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/environment/ament_prefix_path.dsv\n'}
+[12.543219] (robot_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/environment/path.sh\n'}
+[12.566846] (robot_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/environment/path.dsv\n'}
+[12.590385] (robot_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/local_setup.bash\n'}
+[12.600855] (-) TimerEvent: {}
+[12.606037] (robot_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/local_setup.sh\n'}
+[12.634799] (robot_bringup) StdoutLine: {'line': b"writing manifest file '../../build/robot_bringup/robot_bringup.egg-info/SOURCES.txt'\n"}
+[12.636869] (robot_bringup) StdoutLine: {'line': b'running build\n'}
+[12.637947] (robot_bringup) StdoutLine: {'line': b'running build_py\n'}
+[12.639965] (robot_bringup) StdoutLine: {'line': b'creating /home/daemon888/my_ros2_ws/build/robot_bringup/build\n'}
+[12.640785] (robot_bringup) StdoutLine: {'line': b'creating /home/daemon888/my_ros2_ws/build/robot_bringup/build/lib\n'}
+[12.642128] (robot_bringup) StdoutLine: {'line': b'creating /home/daemon888/my_ros2_ws/build/robot_bringup/build/lib/robot_bringup\n'}
+[12.642829] (robot_bringup) StdoutLine: {'line': b'copying robot_bringup/__init__.py -> /home/daemon888/my_ros2_ws/build/robot_bringup/build/lib/robot_bringup\n'}
+[12.644292] (robot_bringup) StdoutLine: {'line': b'running install\n'}
+[12.647754] (robot_bringup) StdoutLine: {'line': b'running install_lib\n'}
+[12.651496] (robot_bringup) StdoutLine: {'line': b'creating /home/daemon888/my_ros2_ws/install/robot_bringup/lib/python3.10/site-packages/robot_bringup\n'}
+[12.654325] (robot_bringup) StdoutLine: {'line': b'copying /home/daemon888/my_ros2_ws/build/robot_bringup/build/lib/robot_bringup/__init__.py -> /home/daemon888/my_ros2_ws/install/robot_bringup/lib/python3.10/site-packages/robot_bringup\n'}
+[12.658914] (robot_bringup) StdoutLine: {'line': b'byte-compiling /home/daemon888/my_ros2_ws/install/robot_bringup/lib/python3.10/site-packages/robot_bringup/__init__.py to __init__.cpython-310.pyc\n'}
+[12.662573] (robot_bringup) StdoutLine: {'line': b'running install_data\n'}
+[12.664234] (robot_bringup) StdoutLine: {'line': b'copying resource/robot_bringup -> /home/daemon888/my_ros2_ws/install/robot_bringup/share/ament_index/resource_index/packages\n'}
+[12.701339] (-) TimerEvent: {}
+[12.802672] (-) TimerEvent: {}
+[12.904356] (-) TimerEvent: {}
+[12.981313] (robot_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/local_setup.zsh\n'}
+[13.004611] (-) TimerEvent: {}
+[13.006140] (robot_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/local_setup.dsv\n'}
+[13.007006] (robot_description) StdoutLine: {'line': b'-- Symlinking: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/package.dsv\n'}
+[13.079470] (robot_bringup) StdoutLine: {'line': b'copying package.xml -> /home/daemon888/my_ros2_ws/install/robot_bringup/share/robot_bringup\n'}
+[13.104870] (-) TimerEvent: {}
+[13.116586] (robot_bringup) StdoutLine: {'line': b'running install_egg_info\n'}
+[13.121931] (robot_bringup) StdoutLine: {'line': b'Copying ../../build/robot_bringup/robot_bringup.egg-info to /home/daemon888/my_ros2_ws/install/robot_bringup/lib/python3.10/site-packages/robot_bringup-0.0.0-py3.10.egg-info\n'}
+[13.122914] (robot_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/ament_index/resource_index/packages/robot_description\n'}
+[13.205169] (-) TimerEvent: {}
+[13.255806] (robot_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/cmake/robot_descriptionConfig.cmake\n'}
+[13.275895] (robot_bringup) StdoutLine: {'line': b'running install_scripts\n'}
+[13.281301] (robot_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/cmake/robot_descriptionConfig-version.cmake\n'}
+[13.305366] (-) TimerEvent: {}
+[13.341481] (robot_bringup) StdoutLine: {'line': b"writing list of installed files to '/home/daemon888/my_ros2_ws/build/robot_bringup/install.log'\n"}
+[13.346544] (robot_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/package.xml\n'}
+[13.357638] (robot_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/launch/display.launch.py\n'}
+[13.401323] (robot_bringup) CommandEnded: {'returncode': 0}
+[13.405779] (-) TimerEvent: {}
+[13.439488] (robot_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/launch/gazebo.launch.py\n'}
+[13.439875] (robot_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/urdf/macros/camera.xacro\n'}
+[13.440068] (robot_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/urdf/macros/cube_holder.xacro\n'}
+[13.440256] (robot_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/urdf/macros/lidar.xacro\n'}
+[13.489822] (robot_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/urdf/macros/robot_gazebo.xacro\n'}
+[13.491151] (robot_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/urdf/macros/wheel.xacro\n'}
+[13.506172] (-) TimerEvent: {}
+[13.582428] (robot_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/urdf/robot.urdf\n'}
+[13.606609] (-) TimerEvent: {}
+[13.610149] (robot_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/urdf/robot.urdf.xacro\n'}
+[13.686507] (robot_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/urdf/urdf_file/robot_df.urdf\n'}
+[13.706964] (-) TimerEvent: {}
+[13.808442] (-) TimerEvent: {}
+[13.847983] (robot_description) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/worlds/cones.sdf\n'}
+[13.908799] (-) TimerEvent: {}
+[14.010130] (-) TimerEvent: {}
+[14.111624] (-) TimerEvent: {}
+[14.212909] (-) TimerEvent: {}
+[14.314220] (-) TimerEvent: {}
+[14.415790] (-) TimerEvent: {}
+[14.517130] (-) TimerEvent: {}
+[14.618418] (-) TimerEvent: {}
+[14.719978] (-) TimerEvent: {}
+[14.821254] (-) TimerEvent: {}
+[14.922568] (-) TimerEvent: {}
+[15.024173] (-) TimerEvent: {}
+[15.125451] (-) TimerEvent: {}
+[15.226831] (-) TimerEvent: {}
+[15.328428] (-) TimerEvent: {}
+[15.430313] (-) TimerEvent: {}
+[15.531832] (-) TimerEvent: {}
+[15.633371] (-) TimerEvent: {}
+[15.734719] (-) TimerEvent: {}
+[15.804760] (robot_bringup) JobEnded: {'identifier': 'robot_bringup', 'rc': 0}
+[15.819153] (robot_description) CommandEnded: {'returncode': 0}
+[15.835335] (-) TimerEvent: {}
+[15.936709] (-) TimerEvent: {}
+[16.037932] (-) TimerEvent: {}
+[16.208578] (-) TimerEvent: {}
+[16.360318] (-) TimerEvent: {}
+[16.461597] (-) TimerEvent: {}
+[16.562828] (-) TimerEvent: {}
+[16.664282] (-) TimerEvent: {}
+[16.765500] (-) TimerEvent: {}
+[16.833014] (robot_description) JobEnded: {'identifier': 'robot_description', 'rc': 0}
+[16.865964] (-) TimerEvent: {}
+[16.966847] (-) TimerEvent: {}
+[17.068358] (-) TimerEvent: {}
+[17.169580] (-) TimerEvent: {}
+[17.271328] (-) TimerEvent: {}
+[17.372514] (-) TimerEvent: {}
+[17.473812] (-) TimerEvent: {}
+[17.575213] (-) TimerEvent: {}
+[17.676394] (-) TimerEvent: {}
+[17.777760] (-) TimerEvent: {}
+[17.878988] (-) TimerEvent: {}
+[17.980405] (-) TimerEvent: {}
+[18.081664] (-) TimerEvent: {}
+[18.182956] (-) TimerEvent: {}
+[18.284365] (-) TimerEvent: {}
+[18.385756] (-) TimerEvent: {}
+[18.486967] (-) TimerEvent: {}
+[18.588359] (-) TimerEvent: {}
+[18.689557] (-) TimerEvent: {}
+[18.790910] (-) TimerEvent: {}
+[18.892382] (-) TimerEvent: {}
+[18.993594] (-) TimerEvent: {}
+[19.094940] (-) TimerEvent: {}
+[19.196343] (-) TimerEvent: {}
+[19.297536] (-) TimerEvent: {}
+[19.398798] (-) TimerEvent: {}
+[19.500266] (-) TimerEvent: {}
+[19.601546] (-) TimerEvent: {}
+[19.702746] (-) TimerEvent: {}
+[19.804419] (-) TimerEvent: {}
+[19.905676] (-) TimerEvent: {}
+[20.006940] (-) TimerEvent: {}
+[20.108355] (-) TimerEvent: {}
+[20.209647] (-) TimerEvent: {}
+[20.310851] (-) TimerEvent: {}
+[20.412242] (-) TimerEvent: {}
+[20.513525] (-) TimerEvent: {}
+[20.614739] (-) TimerEvent: {}
+[20.716503] (-) TimerEvent: {}
+[20.817810] (-) TimerEvent: {}
+[20.919303] (-) TimerEvent: {}
+[21.020513] (-) TimerEvent: {}
+[21.121720] (-) TimerEvent: {}
+[21.222930] (-) TimerEvent: {}
+[21.324475] (-) TimerEvent: {}
+[21.425644] (-) TimerEvent: {}
+[21.526837] (-) TimerEvent: {}
+[21.628576] (-) TimerEvent: {}
+[21.729785] (-) TimerEvent: {}
+[21.830948] (-) TimerEvent: {}
+[21.932572] (-) TimerEvent: {}
+[22.033696] (-) TimerEvent: {}
+[22.134793] (-) TimerEvent: {}
+[22.235507] (-) TimerEvent: {}
+[22.336167] (-) TimerEvent: {}
+[22.437379] (-) TimerEvent: {}
+[22.538209] (-) TimerEvent: {}
+[22.639669] (-) TimerEvent: {}
+[22.740886] (-) TimerEvent: {}
+[22.842046] (-) TimerEvent: {}
+[22.943178] (-) TimerEvent: {}
+[23.043822] (-) TimerEvent: {}
+[23.144662] (-) TimerEvent: {}
+[23.245884] (-) TimerEvent: {}
+[23.347367] (-) TimerEvent: {}
+[23.448661] (-) TimerEvent: {}
+[23.549864] (-) TimerEvent: {}
+[23.651282] (-) TimerEvent: {}
+[23.752491] (-) TimerEvent: {}
+[23.854042] (-) TimerEvent: {}
+[23.955785] (-) TimerEvent: {}
+[24.057020] (-) TimerEvent: {}
+[24.158243] (-) TimerEvent: {}
+[24.259788] (-) TimerEvent: {}
+[24.361329] (-) TimerEvent: {}
+[24.462545] (-) TimerEvent: {}
+[24.564184] (-) TimerEvent: {}
+[24.665475] (-) TimerEvent: {}
+[24.766994] (-) TimerEvent: {}
+[24.868416] (-) TimerEvent: {}
+[24.969759] (-) TimerEvent: {}
+[25.071427] (-) TimerEvent: {}
+[25.172751] (-) TimerEvent: {}
+[25.274034] (-) TimerEvent: {}
+[25.375406] (-) TimerEvent: {}
+[25.476884] (-) TimerEvent: {}
+[25.578038] (-) TimerEvent: {}
+[25.679395] (-) TimerEvent: {}
+[25.780492] (-) TimerEvent: {}
+[25.881701] (-) TimerEvent: {}
+[25.983362] (-) TimerEvent: {}
+[26.084512] (-) TimerEvent: {}
+[26.185725] (-) TimerEvent: {}
+[26.287302] (-) TimerEvent: {}
+[26.388523] (-) TimerEvent: {}
+[26.489907] (-) TimerEvent: {}
+[26.591492] (-) TimerEvent: {}
+[26.692558] (-) TimerEvent: {}
+[26.793802] (-) TimerEvent: {}
+[26.894976] (-) TimerEvent: {}
+[26.996397] (-) TimerEvent: {}
+[27.097706] (-) TimerEvent: {}
+[27.198830] (-) TimerEvent: {}
+[27.300278] (-) TimerEvent: {}
+[27.402033] (-) TimerEvent: {}
+[27.503407] (-) TimerEvent: {}
+[27.604785] (-) TimerEvent: {}
+[27.706241] (-) TimerEvent: {}
+[27.807760] (-) TimerEvent: {}
+[27.908863] (-) TimerEvent: {}
+[28.010074] (-) TimerEvent: {}
+[28.111379] (-) TimerEvent: {}
+[28.212643] (-) TimerEvent: {}
+[28.314055] (-) TimerEvent: {}
+[28.415390] (-) TimerEvent: {}
+[28.516832] (-) TimerEvent: {}
+[28.618012] (-) TimerEvent: {}
+[28.719397] (-) TimerEvent: {}
+[28.820845] (-) TimerEvent: {}
+[28.922290] (-) TimerEvent: {}
+[29.023647] (-) TimerEvent: {}
+[29.124869] (-) TimerEvent: {}
+[29.226291] (-) TimerEvent: {}
+[29.327936] (-) TimerEvent: {}
+[29.429364] (-) TimerEvent: {}
+[29.530661] (-) TimerEvent: {}
+[29.632084] (-) TimerEvent: {}
+[29.733298] (-) TimerEvent: {}
+[29.834605] (-) TimerEvent: {}
+[29.936578] (-) TimerEvent: {}
+[30.038477] (-) TimerEvent: {}
+[30.140188] (-) TimerEvent: {}
+[30.241398] (-) TimerEvent: {}
+[30.342737] (-) TimerEvent: {}
+[30.444058] (-) TimerEvent: {}
+[30.545355] (-) TimerEvent: {}
+[30.646785] (-) TimerEvent: {}
+[30.748258] (-) TimerEvent: {}
+[30.849609] (-) TimerEvent: {}
+[30.950898] (-) TimerEvent: {}
+[31.052686] (-) TimerEvent: {}
+[31.153913] (-) TimerEvent: {}
+[31.255313] (-) TimerEvent: {}
+[31.356505] (-) TimerEvent: {}
+[31.457728] (-) TimerEvent: {}
+[31.559249] (-) TimerEvent: {}
+[31.660530] (-) TimerEvent: {}
+[31.762030] (-) TimerEvent: {}
+[31.863398] (-) TimerEvent: {}
+[31.964946] (-) TimerEvent: {}
+[32.066163] (-) TimerEvent: {}
+[32.167432] (-) TimerEvent: {}
+[32.268994] (-) TimerEvent: {}
+[32.370436] (-) TimerEvent: {}
+[32.471911] (-) TimerEvent: {}
+[32.573217] (-) TimerEvent: {}
+[32.674766] (-) TimerEvent: {}
+[32.776224] (-) TimerEvent: {}
+[32.877679] (-) TimerEvent: {}
+[32.979345] (-) TimerEvent: {}
+[33.080735] (-) TimerEvent: {}
+[33.182006] (-) TimerEvent: {}
+[33.283392] (-) TimerEvent: {}
+[33.384607] (-) TimerEvent: {}
+[33.485813] (-) TimerEvent: {}
+[33.587406] (-) TimerEvent: {}
+[33.688482] (-) TimerEvent: {}
+[33.789700] (-) TimerEvent: {}
+[33.891472] (-) TimerEvent: {}
+[33.993116] (-) TimerEvent: {}
+[34.094426] (-) TimerEvent: {}
+[34.196490] (-) TimerEvent: {}
+[34.297932] (-) TimerEvent: {}
+[34.399327] (-) TimerEvent: {}
+[34.500546] (-) TimerEvent: {}
+[34.601767] (-) TimerEvent: {}
+[34.703251] (-) TimerEvent: {}
+[34.804644] (-) TimerEvent: {}
+[34.905842] (-) TimerEvent: {}
+[35.007271] (-) TimerEvent: {}
+[35.108544] (-) TimerEvent: {}
+[35.209672] (-) TimerEvent: {}
+[35.311222] (-) TimerEvent: {}
+[35.412501] (-) TimerEvent: {}
+[35.514040] (-) TimerEvent: {}
+[35.615392] (-) TimerEvent: {}
+[35.716731] (-) TimerEvent: {}
+[35.817970] (-) TimerEvent: {}
+[35.919368] (-) TimerEvent: {}
+[36.020595] (-) TimerEvent: {}
+[36.121883] (-) TimerEvent: {}
+[36.223547] (-) TimerEvent: {}
+[36.324928] (-) TimerEvent: {}
+[36.426220] (-) TimerEvent: {}
+[36.527710] (-) TimerEvent: {}
+[36.628959] (-) TimerEvent: {}
+[36.730220] (-) TimerEvent: {}
+[36.832070] (-) TimerEvent: {}
+[36.933376] (-) TimerEvent: {}
+[37.034688] (-) TimerEvent: {}
+[37.136289] (-) TimerEvent: {}
+[37.237373] (-) TimerEvent: {}
+[37.338763] (-) TimerEvent: {}
+[37.440232] (-) TimerEvent: {}
+[37.541754] (-) TimerEvent: {}
+[37.642960] (-) TimerEvent: {}
+[37.744927] (-) TimerEvent: {}
+[37.846123] (-) TimerEvent: {}
+[37.947305] (-) TimerEvent: {}
+[38.048521] (-) TimerEvent: {}
+[38.149731] (-) TimerEvent: {}
+[38.251319] (-) TimerEvent: {}
+[38.353095] (-) TimerEvent: {}
+[38.454571] (-) TimerEvent: {}
+[38.556041] (-) TimerEvent: {}
+[38.657310] (-) TimerEvent: {}
+[38.758560] (-) TimerEvent: {}
+[38.860143] (-) TimerEvent: {}
+[38.961506] (-) TimerEvent: {}
+[39.062718] (-) TimerEvent: {}
+[39.164136] (-) TimerEvent: {}
+[39.265621] (-) TimerEvent: {}
+[39.366685] (-) TimerEvent: {}
+[39.467716] (-) TimerEvent: {}
+[39.568935] (-) TimerEvent: {}
+[39.670128] (-) TimerEvent: {}
+[39.771329] (-) TimerEvent: {}
+[39.872539] (-) TimerEvent: {}
+[39.973720] (-) TimerEvent: {}
+[40.075445] (-) TimerEvent: {}
+[40.176810] (-) TimerEvent: {}
+[40.277902] (-) TimerEvent: {}
+[40.379293] (-) TimerEvent: {}
+[40.480501] (-) TimerEvent: {}
+[40.582219] (-) TimerEvent: {}
+[40.683954] (-) TimerEvent: {}
+[40.785160] (-) TimerEvent: {}
+[40.886274] (-) TimerEvent: {}
+[40.987768] (-) TimerEvent: {}
+[41.089228] (-) TimerEvent: {}
+[41.190742] (-) TimerEvent: {}
+[41.292430] (-) TimerEvent: {}
+[41.393773] (-) TimerEvent: {}
+[41.494983] (-) TimerEvent: {}
+[41.596753] (-) TimerEvent: {}
+[41.697993] (-) TimerEvent: {}
+[41.799400] (-) TimerEvent: {}
+[41.900596] (-) TimerEvent: {}
+[42.001799] (-) TimerEvent: {}
+[42.103362] (-) TimerEvent: {}
+[42.204728] (-) TimerEvent: {}
+[42.306425] (-) TimerEvent: {}
+[42.408190] (-) TimerEvent: {}
+[42.509293] (-) TimerEvent: {}
+[42.610628] (-) TimerEvent: {}
+[42.712158] (-) TimerEvent: {}
+[42.813606] (-) TimerEvent: {}
+[42.914808] (-) TimerEvent: {}
+[43.016179] (-) TimerEvent: {}
+[43.117631] (-) TimerEvent: {}
+[43.219261] (-) TimerEvent: {}
+[43.320518] (-) TimerEvent: {}
+[43.421742] (-) TimerEvent: {}
+[43.522968] (-) TimerEvent: {}
+[43.624431] (-) TimerEvent: {}
+[43.726154] (-) TimerEvent: {}
+[43.827396] (-) TimerEvent: {}
+[43.928751] (-) TimerEvent: {}
+[44.029959] (-) TimerEvent: {}
+[44.131352] (-) TimerEvent: {}
+[44.232468] (-) TimerEvent: {}
+[44.334030] (-) TimerEvent: {}
+[44.435909] (-) TimerEvent: {}
+[44.537410] (-) TimerEvent: {}
+[44.638578] (-) TimerEvent: {}
+[44.740080] (-) TimerEvent: {}
+[44.841514] (-) TimerEvent: {}
+[44.942740] (-) TimerEvent: {}
+[45.044262] (-) TimerEvent: {}
+[45.145385] (-) TimerEvent: {}
+[45.246640] (-) TimerEvent: {}
+[45.348042] (-) TimerEvent: {}
+[45.449360] (-) TimerEvent: {}
+[45.550826] (-) TimerEvent: {}
+[45.652498] (-) TimerEvent: {}
+[45.753733] (-) TimerEvent: {}
+[45.855290] (-) TimerEvent: {}
+[45.956667] (-) TimerEvent: {}
+[46.058094] (-) TimerEvent: {}
+[46.159526] (-) TimerEvent: {}
+[46.261048] (-) TimerEvent: {}
+[46.362318] (-) TimerEvent: {}
+[46.463765] (-) TimerEvent: {}
+[46.564984] (-) TimerEvent: {}
+[46.666184] (-) TimerEvent: {}
+[46.767443] (-) TimerEvent: {}
+[46.868586] (-) TimerEvent: {}
+[46.969785] (-) TimerEvent: {}
+[47.071239] (-) TimerEvent: {}
+[47.172669] (-) TimerEvent: {}
+[47.273890] (-) TimerEvent: {}
+[47.375362] (-) TimerEvent: {}
+[47.476808] (-) TimerEvent: {}
+[47.578048] (-) TimerEvent: {}
+[47.679338] (-) TimerEvent: {}
+[47.780668] (-) TimerEvent: {}
+[47.881929] (-) TimerEvent: {}
+[47.983331] (-) TimerEvent: {}
+[48.084420] (-) TimerEvent: {}
+[48.185847] (-) TimerEvent: {}
+[48.287265] (-) TimerEvent: {}
+[48.388653] (-) TimerEvent: {}
+[48.489749] (-) TimerEvent: {}
+[48.591227] (-) TimerEvent: {}
+[48.692592] (-) TimerEvent: {}
+[48.794086] (-) TimerEvent: {}
+[48.895741] (-) TimerEvent: {}
+[48.997322] (-) TimerEvent: {}
+[49.098551] (-) TimerEvent: {}
+[49.199964] (-) TimerEvent: {}
+[49.301618] (-) TimerEvent: {}
+[49.402891] (-) TimerEvent: {}
+[49.504670] (-) TimerEvent: {}
+[49.606440] (-) TimerEvent: {}
+[49.708351] (-) TimerEvent: {}
+[49.809958] (-) TimerEvent: {}
+[49.911362] (-) TimerEvent: {}
+[50.012624] (-) TimerEvent: {}
+[50.113849] (-) TimerEvent: {}
+[50.215228] (-) TimerEvent: {}
+[50.316581] (-) TimerEvent: {}
+[50.417794] (-) TimerEvent: {}
+[50.519217] (-) TimerEvent: {}
+[50.620816] (-) TimerEvent: {}
+[50.722042] (-) TimerEvent: {}
+[50.824869] (-) TimerEvent: {}
+[50.926081] (-) TimerEvent: {}
+[51.027354] (-) TimerEvent: {}
+[51.128457] (-) TimerEvent: {}
+[51.229996] (-) TimerEvent: {}
+[51.331435] (-) TimerEvent: {}
+[51.432727] (-) TimerEvent: {}
+[51.533913] (-) TimerEvent: {}
+[51.635291] (-) TimerEvent: {}
+[51.736881] (-) TimerEvent: {}
+[51.838384] (-) TimerEvent: {}
+[51.939892] (-) TimerEvent: {}
+[52.041160] (-) TimerEvent: {}
+[52.142353] (-) TimerEvent: {}
+[52.243985] (-) TimerEvent: {}
+[52.345315] (-) TimerEvent: {}
+[52.446703] (-) TimerEvent: {}
+[52.548157] (-) TimerEvent: {}
+[52.649363] (-) TimerEvent: {}
+[52.750576] (-) TimerEvent: {}
+[52.852052] (-) TimerEvent: {}
+[52.953580] (-) TimerEvent: {}
+[53.054849] (-) TimerEvent: {}
+[53.156424] (-) TimerEvent: {}
+[53.257639] (-) TimerEvent: {}
+[53.358892] (-) TimerEvent: {}
+[53.460996] (-) TimerEvent: {}
+[53.562335] (-) TimerEvent: {}
+[53.663777] (-) TimerEvent: {}
+[53.765035] (-) TimerEvent: {}
+[53.866423] (-) TimerEvent: {}
+[53.967870] (-) TimerEvent: {}
+[54.069246] (-) TimerEvent: {}
+[54.170428] (-) TimerEvent: {}
+[54.272117] (-) TimerEvent: {}
+[54.373264] (-) TimerEvent: {}
+[54.474554] (-) TimerEvent: {}
+[54.576088] (-) TimerEvent: {}
+[54.677472] (-) TimerEvent: {}
+[54.901823] (-) TimerEvent: {}
+[55.003271] (-) TimerEvent: {}
+[55.104689] (-) TimerEvent: {}
+[55.206057] (-) TimerEvent: {}
+[55.307386] (-) TimerEvent: {}
+[55.408214] (-) TimerEvent: {}
+[55.509631] (-) TimerEvent: {}
+[55.610978] (-) TimerEvent: {}
+[55.712408] (-) TimerEvent: {}
+[55.813633] (-) TimerEvent: {}
+[55.915368] (-) TimerEvent: {}
+[56.016578] (-) TimerEvent: {}
+[56.118204] (-) TimerEvent: {}
+[56.220231] (-) TimerEvent: {}
+[56.321573] (-) TimerEvent: {}
+[56.422873] (-) TimerEvent: {}
+[56.524333] (-) TimerEvent: {}
+[56.625894] (-) TimerEvent: {}
+[56.727350] (-) TimerEvent: {}
+[56.828578] (-) TimerEvent: {}
+[56.929855] (-) TimerEvent: {}
+[57.031278] (-) TimerEvent: {}
+[57.132504] (-) TimerEvent: {}
+[57.233841] (-) TimerEvent: {}
+[57.335241] (-) TimerEvent: {}
+[57.436701] (-) TimerEvent: {}
+[57.538028] (-) TimerEvent: {}
+[57.639581] (-) TimerEvent: {}
+[57.740794] (-) TimerEvent: {}
+[57.841913] (-) TimerEvent: {}
+[57.943349] (-) TimerEvent: {}
+[58.044944] (-) TimerEvent: {}
+[58.145762] (-) TimerEvent: {}
+[58.246954] (-) TimerEvent: {}
+[58.348803] (-) TimerEvent: {}
+[58.449967] (-) TimerEvent: {}
+[58.551432] (-) TimerEvent: {}
+[58.652644] (-) TimerEvent: {}
+[58.753858] (-) TimerEvent: {}
+[58.855352] (-) TimerEvent: {}
+[58.956537] (-) TimerEvent: {}
+[59.058156] (-) TimerEvent: {}
+[59.159572] (-) TimerEvent: {}
+[59.260818] (-) TimerEvent: {}
+[59.362121] (-) TimerEvent: {}
+[59.463350] (-) TimerEvent: {}
+[59.564576] (-) TimerEvent: {}
+[59.665810] (-) TimerEvent: {}
+[59.767281] (-) TimerEvent: {}
+[59.868485] (-) TimerEvent: {}
+[59.969952] (-) TimerEvent: {}
+[60.071402] (-) TimerEvent: {}
+[60.173560] (-) TimerEvent: {}
+[60.274792] (-) TimerEvent: {}
+[60.376212] (-) TimerEvent: {}
+[60.477517] (-) TimerEvent: {}
+[60.578918] (-) TimerEvent: {}
+[60.680679] (-) TimerEvent: {}
+[60.782107] (-) TimerEvent: {}
+[60.883318] (-) TimerEvent: {}
+[60.984812] (-) TimerEvent: {}
+[61.086101] (-) TimerEvent: {}
+[61.187293] (-) TimerEvent: {}
+[61.288406] (-) TimerEvent: {}
+[61.389587] (-) TimerEvent: {}
+[61.490821] (-) TimerEvent: {}
+[61.592303] (-) TimerEvent: {}
+[61.693453] (-) TimerEvent: {}
+[61.794677] (-) TimerEvent: {}
+[61.896318] (-) TimerEvent: {}
+[61.997548] (-) TimerEvent: {}
+[62.098552] (-) TimerEvent: {}
+[62.199209] (-) TimerEvent: {}
+[62.299837] (-) TimerEvent: {}
+[62.400473] (-) TimerEvent: {}
+[62.501298] (-) TimerEvent: {}
+[62.602498] (-) TimerEvent: {}
+[62.704083] (-) TimerEvent: {}
+[62.805306] (-) TimerEvent: {}
+[62.906771] (-) TimerEvent: {}
+[63.008257] (-) TimerEvent: {}
+[63.109491] (-) TimerEvent: {}
+[63.210718] (-) TimerEvent: {}
+[63.312608] (-) TimerEvent: {}
+[63.413851] (-) TimerEvent: {}
+[63.514854] (-) TimerEvent: {}
+[63.615559] (-) TimerEvent: {}
+[63.716186] (-) TimerEvent: {}
+[63.816901] (-) TimerEvent: {}
+[63.917497] (-) TimerEvent: {}
+[64.018086] (-) TimerEvent: {}
+[64.118681] (-) TimerEvent: {}
+[64.219390] (-) TimerEvent: {}
+[64.320080] (-) TimerEvent: {}
+[64.420713] (-) TimerEvent: {}
+[64.521313] (-) TimerEvent: {}
+[64.621916] (-) TimerEvent: {}
+[64.722484] (-) TimerEvent: {}
+[64.823197] (-) TimerEvent: {}
+[64.923800] (-) TimerEvent: {}
+[65.024637] (-) TimerEvent: {}
+[65.126022] (-) TimerEvent: {}
+[65.227270] (-) TimerEvent: {}
+[65.328317] (-) TimerEvent: {}
+[65.429102] (-) TimerEvent: {}
+[65.530607] (-) TimerEvent: {}
+[65.632078] (-) TimerEvent: {}
+[65.733491] (-) TimerEvent: {}
+[65.834660] (-) TimerEvent: {}
+[65.936094] (-) TimerEvent: {}
+[66.037204] (-) TimerEvent: {}
+[66.138187] (-) TimerEvent: {}
+[66.239811] (-) TimerEvent: {}
+[66.341010] (-) TimerEvent: {}
+[66.442256] (-) TimerEvent: {}
+[66.543694] (-) TimerEvent: {}
+[66.644981] (-) TimerEvent: {}
+[66.745987] (-) TimerEvent: {}
+[66.847480] (-) TimerEvent: {}
+[66.948704] (-) TimerEvent: {}
+[67.049933] (-) TimerEvent: {}
+[67.151347] (-) TimerEvent: {}
+[67.252408] (-) TimerEvent: {}
+[67.353790] (-) TimerEvent: {}
+[67.454779] (-) TimerEvent: {}
+[67.556078] (-) TimerEvent: {}
+[67.656926] (-) TimerEvent: {}
+[67.758460] (-) TimerEvent: {}
+[67.860049] (-) TimerEvent: {}
+[67.960906] (-) TimerEvent: {}
+[68.062049] (-) TimerEvent: {}
+[68.163258] (-) TimerEvent: {}
+[68.264403] (-) TimerEvent: {}
+[68.365832] (-) TimerEvent: {}
+[68.467250] (-) TimerEvent: {}
+[68.568350] (-) TimerEvent: {}
+[68.669579] (-) TimerEvent: {}
+[68.771372] (-) TimerEvent: {}
+[68.872184] (-) TimerEvent: {}
+[68.973531] (-) TimerEvent: {}
+[69.074753] (-) TimerEvent: {}
+[69.176499] (-) TimerEvent: {}
+[69.277649] (-) TimerEvent: {}
+[69.378485] (-) TimerEvent: {}
+[69.479191] (-) TimerEvent: {}
+[69.580075] (-) TimerEvent: {}
+[69.681578] (-) TimerEvent: {}
+[69.782364] (-) TimerEvent: {}
+[69.883730] (-) TimerEvent: {}
+[69.984976] (-) TimerEvent: {}
+[70.086203] (-) TimerEvent: {}
+[70.187689] (-) TimerEvent: {}
+[70.288523] (-) TimerEvent: {}
+[70.389500] (-) TimerEvent: {}
+[70.490707] (-) TimerEvent: {}
+[70.591612] (-) TimerEvent: {}
+[70.692636] (-) TimerEvent: {}
+[70.793494] (-) TimerEvent: {}
+[70.894646] (-) TimerEvent: {}
+[70.996192] (-) TimerEvent: {}
+[71.097400] (-) TimerEvent: {}
+[71.198711] (-) TimerEvent: {}
+[71.300296] (-) TimerEvent: {}
+[71.401475] (-) TimerEvent: {}
+[71.502309] (-) TimerEvent: {}
+[71.603753] (-) TimerEvent: {}
+[71.705045] (-) TimerEvent: {}
+[71.806309] (-) TimerEvent: {}
+[71.908015] (-) TimerEvent: {}
+[72.009218] (-) TimerEvent: {}
+[72.110530] (-) TimerEvent: {}
+[72.211976] (-) TimerEvent: {}
+[72.313325] (-) TimerEvent: {}
+[72.414593] (-) TimerEvent: {}
+[72.515395] (-) TimerEvent: {}
+[72.616625] (-) TimerEvent: {}
+[72.718157] (-) TimerEvent: {}
+[72.819464] (-) TimerEvent: {}
+[72.920734] (-) TimerEvent: {}
+[73.021997] (-) TimerEvent: {}
+[73.123407] (-) TimerEvent: {}
+[73.225116] (-) TimerEvent: {}
+[73.326296] (-) TimerEvent: {}
+[73.427709] (-) TimerEvent: {}
+[73.528868] (-) TimerEvent: {}
+[73.630145] (-) TimerEvent: {}
+[73.731369] (-) TimerEvent: {}
+[73.832558] (-) TimerEvent: {}
+[73.934137] (-) TimerEvent: {}
+[74.035983] (-) TimerEvent: {}
+[74.137195] (-) TimerEvent: {}
+[74.238677] (-) TimerEvent: {}
+[74.340177] (-) TimerEvent: {}
+[74.441384] (-) TimerEvent: {}
+[74.542601] (-) TimerEvent: {}
+[74.644408] (-) TimerEvent: {}
+[74.745671] (-) TimerEvent: {}
+[74.846909] (-) TimerEvent: {}
+[74.948118] (-) TimerEvent: {}
+[75.048932] (-) TimerEvent: {}
+[75.150160] (-) TimerEvent: {}
+[75.251547] (-) TimerEvent: {}
+[75.353161] (-) TimerEvent: {}
+[75.454452] (-) TimerEvent: {}
+[75.555889] (-) TimerEvent: {}
+[75.657159] (-) TimerEvent: {}
+[75.758384] (-) TimerEvent: {}
+[75.859860] (-) TimerEvent: {}
+[75.961113] (-) TimerEvent: {}
+[76.062478] (-) TimerEvent: {}
+[76.164203] (-) TimerEvent: {}
+[76.265395] (-) TimerEvent: {}
+[76.366607] (-) TimerEvent: {}
+[76.468347] (-) TimerEvent: {}
+[76.569918] (-) TimerEvent: {}
+[76.671341] (-) TimerEvent: {}
+[76.772564] (-) TimerEvent: {}
+[76.873826] (-) TimerEvent: {}
+[76.974864] (-) TimerEvent: {}
+[77.076371] (-) TimerEvent: {}
+[77.177623] (-) TimerEvent: {}
+[77.278858] (-) TimerEvent: {}
+[77.380449] (-) TimerEvent: {}
+[77.481674] (-) TimerEvent: {}
+[77.583348] (-) TimerEvent: {}
+[77.684576] (-) TimerEvent: {}
+[77.785816] (-) TimerEvent: {}
+[77.887406] (-) TimerEvent: {}
+[77.988643] (-) TimerEvent: {}
+[78.090002] (-) TimerEvent: {}
+[78.191313] (-) TimerEvent: {}
+[78.292536] (-) TimerEvent: {}
+[78.393875] (-) TimerEvent: {}
+[78.495275] (-) TimerEvent: {}
+[78.596511] (-) TimerEvent: {}
+[78.697808] (-) TimerEvent: {}
+[78.799241] (-) TimerEvent: {}
+[78.900478] (-) TimerEvent: {}
+[79.001765] (-) TimerEvent: {}
+[79.103287] (-) TimerEvent: {}
+[79.204503] (-) TimerEvent: {}
+[79.305796] (-) TimerEvent: {}
+[79.406974] (-) TimerEvent: {}
+[79.508374] (-) TimerEvent: {}
+[79.609617] (-) TimerEvent: {}
+[79.710895] (-) TimerEvent: {}
+[79.812351] (-) TimerEvent: {}
+[79.913599] (-) TimerEvent: {}
+[80.014827] (-) TimerEvent: {}
+[80.116280] (-) TimerEvent: {}
+[80.217642] (-) TimerEvent: {}
+[80.318865] (-) TimerEvent: {}
+[80.420248] (-) TimerEvent: {}
+[80.521875] (-) TimerEvent: {}
+[80.623381] (-) TimerEvent: {}
+[80.724619] (-) TimerEvent: {}
+[80.825807] (-) TimerEvent: {}
+[80.926936] (-) TimerEvent: {}
+[81.028313] (-) TimerEvent: {}
+[81.129656] (-) TimerEvent: {}
+[81.230836] (-) TimerEvent: {}
+[81.332509] (-) TimerEvent: {}
+[81.433351] (-) TimerEvent: {}
+[81.534597] (-) TimerEvent: {}
+[81.636384] (-) TimerEvent: {}
+[81.737706] (-) TimerEvent: {}
+[81.838915] (-) TimerEvent: {}
+[81.940494] (-) TimerEvent: {}
+[82.042058] (-) TimerEvent: {}
+[82.143475] (-) TimerEvent: {}
+[82.244704] (-) TimerEvent: {}
+[82.346161] (-) TimerEvent: {}
+[82.447686] (-) TimerEvent: {}
+[82.548973] (-) TimerEvent: {}
+[82.650458] (-) TimerEvent: {}
+[82.751932] (-) TimerEvent: {}
+[82.853163] (-) TimerEvent: {}
+[82.954437] (-) TimerEvent: {}
+[83.055882] (-) TimerEvent: {}
+[83.157499] (-) TimerEvent: {}
+[83.258906] (-) TimerEvent: {}
+[83.360222] (-) TimerEvent: {}
+[83.461916] (-) TimerEvent: {}
+[83.563449] (-) TimerEvent: {}
+[83.664733] (-) TimerEvent: {}
+[83.766499] (-) TimerEvent: {}
+[83.867906] (-) TimerEvent: {}
+[83.969148] (-) TimerEvent: {}
+[84.070392] (-) TimerEvent: {}
+[84.171746] (-) TimerEvent: {}
+[84.273150] (-) TimerEvent: {}
+[84.374385] (-) TimerEvent: {}
+[84.460449] (sllidar_ros2) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[84.461589] (robot_gazebo) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[84.474685] (-) TimerEvent: {}
+[84.562530] (robot_gazebo) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[84.564566] (sllidar_ros2) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[84.575214] (-) TimerEvent: {}
+[84.676403] (-) TimerEvent: {}
+[84.708856] (robot_gazebo) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[84.710436] (sllidar_ros2) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[84.776686] (-) TimerEvent: {}
+[84.878006] (-) TimerEvent: {}
+[84.979291] (-) TimerEvent: {}
+[85.080703] (-) TimerEvent: {}
+[85.100106] (robot_gazebo) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[85.101216] (sllidar_ros2) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[85.180913] (-) TimerEvent: {}
+[85.281788] (-) TimerEvent: {}
+[85.382975] (-) TimerEvent: {}
+[85.465965] (robot_gazebo) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[85.467727] (sllidar_ros2) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[85.483369] (-) TimerEvent: {}
+[85.585218] (-) TimerEvent: {}
+[85.686447] (-) TimerEvent: {}
+[85.788348] (-) TimerEvent: {}
+[85.889144] (-) TimerEvent: {}
+[85.990183] (-) TimerEvent: {}
+[86.091239] (-) TimerEvent: {}
+[86.192537] (-) TimerEvent: {}
+[86.230674] (robot_gazebo) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[86.231652] (sllidar_ros2) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[86.292884] (-) TimerEvent: {}
+[86.307725] (sllidar_ros2) StdoutLine: {'line': b'-- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)\n'}
+[86.309104] (robot_gazebo) StdoutLine: {'line': b'-- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)\n'}
+[86.393202] (-) TimerEvent: {}
+[86.494430] (-) TimerEvent: {}
+[86.595729] (-) TimerEvent: {}
+[86.696892] (-) TimerEvent: {}
+[86.706945] (robot_gazebo) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_cyclonedds_cpp' as default\n"}
+[86.708909] (sllidar_ros2) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_cyclonedds_cpp' as default\n"}
+[86.797437] (-) TimerEvent: {}
+[86.898768] (-) TimerEvent: {}
+[86.999998] (-) TimerEvent: {}
+[87.101271] (-) TimerEvent: {}
+[87.201882] (-) TimerEvent: {}
+[87.291760] (sllidar_ros2) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[87.302287] (-) TimerEvent: {}
+[87.402879] (-) TimerEvent: {}
+[87.503711] (-) TimerEvent: {}
+[87.604685] (-) TimerEvent: {}
+[87.659104] (sllidar_ros2) StdoutLine: {'line': b'-- Found std_srvs: 4.9.0 (/opt/ros/humble/share/std_srvs/cmake)\n'}
+[87.704888] (-) TimerEvent: {}
+[87.805696] (-) TimerEvent: {}
+[87.906713] (-) TimerEvent: {}
+[88.007950] (-) TimerEvent: {}
+[88.109505] (-) TimerEvent: {}
+[88.210606] (-) TimerEvent: {}
+[88.220820] (sllidar_ros2) StdoutLine: {'line': b'-- Configuring done\n'}
+[88.310945] (-) TimerEvent: {}
+[88.412402] (-) TimerEvent: {}
+[88.513719] (-) TimerEvent: {}
+[88.582705] (robot_gazebo) StdoutLine: {'line': b'-- Found DART: /usr/include (Required is at least version "6.6") found components: dart \n'}
+[88.614062] (-) TimerEvent: {}
+[88.715302] (-) TimerEvent: {}
+[88.800509] (sllidar_ros2) StdoutLine: {'line': b'-- Generating done\n'}
+[88.815597] (-) TimerEvent: {}
+[88.867716] (sllidar_ros2) StdoutLine: {'line': b'-- Build files have been written to: /home/daemon888/my_ros2_ws/build/sllidar_ros2\n'}
+[88.910036] (sllidar_ros2) CommandEnded: {'returncode': 0}
+[88.913865] (sllidar_ros2) JobProgress: {'identifier': 'sllidar_ros2', 'progress': 'build'}
+[88.947418] (sllidar_ros2) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/daemon888/my_ros2_ws/build/sllidar_ros2', '--', '-j4', '-l4'], 'cwd': '/home/daemon888/my_ros2_ws/build/sllidar_ros2', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'daemon888'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('WT_PROFILE_ID', '{4ff56d04-d9cf-57ea-bae2-ad396374e7e3}'), ('HOME', '/home/daemon888'), ('OLDPWD', '/home/daemon888'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/daemon888/my_ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'daemon888'), ('NAME', 'DESKTOP-JP8TD69'), ('WSL_INTEROP', '/run/WSL/144_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files (x86)/Cuminas/Document Express DjVu Plug-in/:/mnt/c/Program Files (x86)/VMware/VMware Player/bin/:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/dotnet/:/mnt/c/sqlite3:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Program Files/CMake/bin:/mnt/c/ProgramData/chocolatey/lib/winlibs/tools/mingw64/bin:/mnt/c/Program Files/Meson/:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files (x86)/GTK2-Runtime/bin:/mnt/c/Program Files/Conan/conan:/mnt/c/Users/admin/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/admin/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/MinGW/bin:/mnt/c/msys64/ucrt64/bin:/mnt/c/Users/admin/AppData/Local/Microsoft/WinGet/Packages/Genivia.ugrep_Microsoft.Winget.Source_8wekyb3d8bbwe:/mnt/c/Users/admin/AppData/Local/Microsoft/WinGet/Packages/ezwinports.make_Microsoft.Winget.Source_8wekyb3d8bbwe/bin:/mnt/c/Program Files (x86)/Dr. Memory/bin/:/mnt/c/Users/admin/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0/LocalCache/local-packages/Python311/Scripts:/mnt/c/Program Files/Git/usr/bin/vim.exe:/mnt/c/ProgramData/mingw64/mingw64/bin:/snap/bin'), ('WT_SESSION', 'b99c76a9-1081-436c-a27a-b49a16fa3864'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/daemon888/my_ros2_ws/install/sllidar_ros2:/home/daemon888/my_ros2_ws/install/robot_gazebo:/home/daemon888/my_ros2_ws/install/robot_description:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/daemon888/my_ros2_ws/build/sllidar_ros2'), ('TURTLEBOT3_MODEL', 'waffle'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/daemon888/my_ros2_ws/build/robot_bringup:/home/daemon888/my_ros2_ws/install/robot_bringup/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/daemon888/my_ros2_ws/install/sllidar_ros2:/home/daemon888/my_ros2_ws/install/robot_gazebo:/home/daemon888/my_ros2_ws/install/robot_description:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble'), ('WSLENV', 'WT_SESSION:WT_PROFILE_ID:')]), 'shell': False}
+[88.951112] (-) TimerEvent: {}
+[89.052790] (-) TimerEvent: {}
+[89.153936] (-) TimerEvent: {}
+[89.254895] (-) TimerEvent: {}
+[89.259498] (sllidar_ros2) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target sllidar_client\x1b[0m\n'}
+[89.307330] (sllidar_ros2) StdoutLine: {'line': b'[ 10%] Built target sllidar_client\n'}
+[89.347123] (sllidar_ros2) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target sllidar_node\x1b[0m\n'}
+[89.355074] (-) TimerEvent: {}
+[89.436237] (sllidar_ros2) StdoutLine: {'line': b'[100%] Built target sllidar_node\n'}
+[89.455206] (-) TimerEvent: {}
+[89.464517] (sllidar_ros2) CommandEnded: {'returncode': 0}
+[89.484095] (sllidar_ros2) JobProgress: {'identifier': 'sllidar_ros2', 'progress': 'install'}
+[89.486143] (sllidar_ros2) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/daemon888/my_ros2_ws/build/sllidar_ros2'], 'cwd': '/home/daemon888/my_ros2_ws/build/sllidar_ros2', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'daemon888'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('WT_PROFILE_ID', '{4ff56d04-d9cf-57ea-bae2-ad396374e7e3}'), ('HOME', '/home/daemon888'), ('OLDPWD', '/home/daemon888'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/daemon888/my_ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'daemon888'), ('NAME', 'DESKTOP-JP8TD69'), ('WSL_INTEROP', '/run/WSL/144_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files (x86)/Cuminas/Document Express DjVu Plug-in/:/mnt/c/Program Files (x86)/VMware/VMware Player/bin/:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/dotnet/:/mnt/c/sqlite3:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Program Files/CMake/bin:/mnt/c/ProgramData/chocolatey/lib/winlibs/tools/mingw64/bin:/mnt/c/Program Files/Meson/:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files (x86)/GTK2-Runtime/bin:/mnt/c/Program Files/Conan/conan:/mnt/c/Users/admin/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/admin/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/MinGW/bin:/mnt/c/msys64/ucrt64/bin:/mnt/c/Users/admin/AppData/Local/Microsoft/WinGet/Packages/Genivia.ugrep_Microsoft.Winget.Source_8wekyb3d8bbwe:/mnt/c/Users/admin/AppData/Local/Microsoft/WinGet/Packages/ezwinports.make_Microsoft.Winget.Source_8wekyb3d8bbwe/bin:/mnt/c/Program Files (x86)/Dr. Memory/bin/:/mnt/c/Users/admin/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0/LocalCache/local-packages/Python311/Scripts:/mnt/c/Program Files/Git/usr/bin/vim.exe:/mnt/c/ProgramData/mingw64/mingw64/bin:/snap/bin'), ('WT_SESSION', 'b99c76a9-1081-436c-a27a-b49a16fa3864'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/daemon888/my_ros2_ws/install/sllidar_ros2:/home/daemon888/my_ros2_ws/install/robot_gazebo:/home/daemon888/my_ros2_ws/install/robot_description:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/daemon888/my_ros2_ws/build/sllidar_ros2'), ('TURTLEBOT3_MODEL', 'waffle'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/daemon888/my_ros2_ws/build/robot_bringup:/home/daemon888/my_ros2_ws/install/robot_bringup/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/daemon888/my_ros2_ws/install/sllidar_ros2:/home/daemon888/my_ros2_ws/install/robot_gazebo:/home/daemon888/my_ros2_ws/install/robot_description:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble'), ('WSLENV', 'WT_SESSION:WT_PROFILE_ID:')]), 'shell': False}
+[89.506002] (sllidar_ros2) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[89.506366] (sllidar_ros2) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[89.555611] (-) TimerEvent: {}
+[89.577785] (sllidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_a1_launch.py\n'}
+[89.607276] (sllidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_a2m12_launch .py\n'}
+[89.608860] (sllidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_a2m7_launch.py\n'}
+[89.624229] (sllidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_a2m8_launch.py\n'}
+[89.626005] (sllidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_a3_launch.py\n'}
+[89.627992] (sllidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_c1_launch.py\n'}
+[89.630135] (sllidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_s1_launch.py\n'}
+[89.648938] (sllidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_s1_tcp_launch.py\n'}
+[89.650596] (sllidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_s2_launch.py\n'}
+[89.652170] (sllidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_s2e_launch.py\n'}
+[89.654826] (sllidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_s3_launch.py\n'}
+[89.655813] (-) TimerEvent: {}
+[89.657181] (sllidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/launch/sllidar_t1_launch.py\n'}
+[89.677860] (sllidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_a1_launch.py\n'}
+[89.708019] (sllidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_a2m12_launch.py\n'}
+[89.733606] (sllidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_a2m7_launch.py\n'}
+[89.735264] (sllidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_a2m8_launch.py\n'}
+[89.736610] (sllidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_a3_launch.py\n'}
+[89.739124] (sllidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_c1_launch.py\n'}
+[89.740171] (sllidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_s1_launch.py\n'}
+[89.742469] (sllidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_s1_tcp_launch.py\n'}
+[89.756259] (-) TimerEvent: {}
+[89.779541] (sllidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_s2_launch.py\n'}
+[89.800340] (sllidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_s2e_launch.py\n'}
+[89.801870] (sllidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_s3_launch.py\n'}
+[89.803879] (sllidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/launch/view_sllidar_t1_launch.py\n'}
+[89.839387] (sllidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/rviz/sllidar_ros2.rviz\n'}
+[89.840238] (sllidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/sllidar_ros2/lib/sllidar_ros2/sllidar_node\n'}
+[89.856674] (-) TimerEvent: {}
+[89.868156] (sllidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/sllidar_ros2/lib/sllidar_ros2/sllidar_client\n'}
+[89.869216] (sllidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/sllidar_ros2/share/ament_index/resource_index/package_run_dependencies/sllidar_ros2\n'}
+[89.890055] (sllidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/sllidar_ros2/share/ament_index/resource_index/parent_prefix_path/sllidar_ros2\n'}
+[89.891484] (sllidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/environment/ament_prefix_path.sh\n'}
+[89.894990] (sllidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/environment/ament_prefix_path.dsv\n'}
+[89.896601] (sllidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/environment/path.sh\n'}
+[89.899661] (sllidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/environment/path.dsv\n'}
+[89.905590] (sllidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/local_setup.bash\n'}
+[89.907418] (sllidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/local_setup.sh\n'}
+[89.920031] (sllidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/local_setup.zsh\n'}
+[89.921439] (sllidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/local_setup.dsv\n'}
+[89.922682] (sllidar_ros2) StdoutLine: {'line': b'-- Symlinking: /home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/package.dsv\n'}
+[89.935677] (robot_gazebo) StdoutLine: {'line': b'-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") \n'}
+[89.956980] (-) TimerEvent: {}
+[90.019579] (sllidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/sllidar_ros2/share/ament_index/resource_index/packages/sllidar_ros2\n'}
+[90.028147] (sllidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[90.031674] (sllidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[90.034462] (sllidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/cmake/sllidar_ros2Config.cmake\n'}
+[90.036930] (sllidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/cmake/sllidar_ros2Config-version.cmake\n'}
+[90.037917] (sllidar_ros2) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/package.xml\n'}
+[90.039120] (robot_gazebo) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[90.049235] (sllidar_ros2) CommandEnded: {'returncode': 0}
+[90.057258] (-) TimerEvent: {}
+[90.159974] (-) TimerEvent: {}
+[90.178631] (sllidar_ros2) JobEnded: {'identifier': 'sllidar_ros2', 'rc': 0}
+[90.260619] (-) TimerEvent: {}
+[90.266687] (robot_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-math6\n'}
+[90.323862] (robot_gazebo) StdoutLine: {'line': b'-- Looking for OGRE...\n'}
+[90.361013] (-) TimerEvent: {}
+[90.403583] (robot_gazebo) StdoutLine: {'line': b'-- Found Ogre Ghadamon (1.9.0)\n'}
+[90.427885] (robot_gazebo) StdoutLine: {'line': b'-- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so\n'}
+[90.461309] (-) TimerEvent: {}
+[90.473532] (robot_gazebo) StdoutLine: {'line': b'-- Looking for OGRE_Paging...\n'}
+[90.497040] (robot_gazebo) StdoutLine: {'line': b'-- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so\n'}
+[90.497372] (robot_gazebo) StdoutLine: {'line': b'-- Looking for OGRE_Terrain...\n'}
+[90.497561] (robot_gazebo) StdoutLine: {'line': b'-- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so\n'}
+[90.497747] (robot_gazebo) StdoutLine: {'line': b'-- Looking for OGRE_Property...\n'}
+[90.497931] (robot_gazebo) StdoutLine: {'line': b'-- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so\n'}
+[90.498145] (robot_gazebo) StdoutLine: {'line': b'-- Looking for OGRE_RTShaderSystem...\n'}
+[90.498328] (robot_gazebo) StdoutLine: {'line': b'-- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so\n'}
+[90.498534] (robot_gazebo) StdoutLine: {'line': b'-- Looking for OGRE_Volume...\n'}
+[90.498716] (robot_gazebo) StdoutLine: {'line': b'-- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so\n'}
+[90.498919] (robot_gazebo) StdoutLine: {'line': b'-- Looking for OGRE_Overlay...\n'}
+[90.499231] (robot_gazebo) StdoutLine: {'line': b'-- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so\n'}
+[90.561671] (-) TimerEvent: {}
+[90.663198] (-) TimerEvent: {}
+[90.764511] (-) TimerEvent: {}
+[90.865799] (-) TimerEvent: {}
+[90.966972] (-) TimerEvent: {}
+[91.068284] (-) TimerEvent: {}
+[91.169496] (-) TimerEvent: {}
+[91.271102] (-) TimerEvent: {}
+[91.372243] (-) TimerEvent: {}
+[91.473564] (-) TimerEvent: {}
+[91.574859] (-) TimerEvent: {}
+[91.676173] (-) TimerEvent: {}
+[91.777563] (-) TimerEvent: {}
+[91.878855] (-) TimerEvent: {}
+[91.980195] (-) TimerEvent: {}
+[92.081386] (-) TimerEvent: {}
+[92.182546] (-) TimerEvent: {}
+[92.283825] (-) TimerEvent: {}
+[92.385069] (-) TimerEvent: {}
+[92.486471] (-) TimerEvent: {}
+[92.588126] (-) TimerEvent: {}
+[92.689508] (-) TimerEvent: {}
+[92.790193] (-) TimerEvent: {}
+[92.890843] (-) TimerEvent: {}
+[92.991444] (-) TimerEvent: {}
+[93.092289] (-) TimerEvent: {}
+[93.193942] (-) TimerEvent: {}
+[93.295772] (-) TimerEvent: {}
+[93.397204] (-) TimerEvent: {}
+[93.498649] (-) TimerEvent: {}
+[93.600380] (-) TimerEvent: {}
+[93.702142] (-) TimerEvent: {}
+[93.803759] (-) TimerEvent: {}
+[93.905100] (-) TimerEvent: {}
+[94.006128] (-) TimerEvent: {}
+[94.106663] (-) TimerEvent: {}
+[94.207414] (-) TimerEvent: {}
+[94.308024] (-) TimerEvent: {}
+[94.408643] (-) TimerEvent: {}
+[94.509220] (-) TimerEvent: {}
+[94.609835] (-) TimerEvent: {}
+[94.710458] (-) TimerEvent: {}
+[94.811132] (-) TimerEvent: {}
+[94.911803] (-) TimerEvent: {}
+[95.012541] (-) TimerEvent: {}
+[95.113197] (-) TimerEvent: {}
+[95.213931] (-) TimerEvent: {}
+[95.314637] (-) TimerEvent: {}
+[95.415337] (-) TimerEvent: {}
+[95.516063] (-) TimerEvent: {}
+[95.616869] (-) TimerEvent: {}
+[95.717531] (-) TimerEvent: {}
+[95.818233] (-) TimerEvent: {}
+[95.918793] (-) TimerEvent: {}
+[96.019437] (-) TimerEvent: {}
+[96.120107] (-) TimerEvent: {}
+[96.220732] (-) TimerEvent: {}
+[96.321278] (-) TimerEvent: {}
+[96.421923] (-) TimerEvent: {}
+[96.522749] (-) TimerEvent: {}
+[96.623429] (-) TimerEvent: {}
+[96.724064] (-) TimerEvent: {}
+[96.824726] (-) TimerEvent: {}
+[96.925329] (-) TimerEvent: {}
+[97.025987] (-) TimerEvent: {}
+[97.126659] (-) TimerEvent: {}
+[97.227421] (-) TimerEvent: {}
+[97.327970] (-) TimerEvent: {}
+[97.428537] (-) TimerEvent: {}
+[97.529175] (-) TimerEvent: {}
+[97.629750] (-) TimerEvent: {}
+[97.730343] (-) TimerEvent: {}
+[97.831074] (-) TimerEvent: {}
+[97.931642] (-) TimerEvent: {}
+[98.032146] (-) TimerEvent: {}
+[98.132710] (-) TimerEvent: {}
+[98.233287] (-) TimerEvent: {}
+[98.333826] (-) TimerEvent: {}
+[98.434396] (-) TimerEvent: {}
+[98.534963] (-) TimerEvent: {}
+[98.635548] (-) TimerEvent: {}
+[98.736110] (-) TimerEvent: {}
+[98.836681] (-) TimerEvent: {}
+[98.937229] (-) TimerEvent: {}
+[99.037791] (-) TimerEvent: {}
+[99.138367] (-) TimerEvent: {}
+[99.238928] (-) TimerEvent: {}
+[99.339532] (-) TimerEvent: {}
+[99.440082] (-) TimerEvent: {}
+[99.540647] (-) TimerEvent: {}
+[99.641221] (-) TimerEvent: {}
+[99.741831] (-) TimerEvent: {}
+[99.842376] (-) TimerEvent: {}
+[99.943135] (-) TimerEvent: {}
+[100.043742] (-) TimerEvent: {}
+[100.144237] (-) TimerEvent: {}
+[100.244819] (-) TimerEvent: {}
+[100.345402] (-) TimerEvent: {}
+[100.445995] (-) TimerEvent: {}
+[100.546588] (-) TimerEvent: {}
+[100.647160] (-) TimerEvent: {}
+[100.747778] (-) TimerEvent: {}
+[100.848299] (-) TimerEvent: {}
+[100.966374] (-) TimerEvent: {}
+[101.066966] (-) TimerEvent: {}
+[101.167550] (-) TimerEvent: {}
+[101.268132] (-) TimerEvent: {}
+[101.368709] (-) TimerEvent: {}
+[101.469303] (-) TimerEvent: {}
+[101.569894] (-) TimerEvent: {}
+[101.670456] (-) TimerEvent: {}
+[101.771054] (-) TimerEvent: {}
+[101.871617] (-) TimerEvent: {}
+[101.972202] (-) TimerEvent: {}
+[102.072800] (-) TimerEvent: {}
+[102.173372] (-) TimerEvent: {}
+[102.273989] (-) TimerEvent: {}
+[102.374745] (-) TimerEvent: {}
+[102.475439] (-) TimerEvent: {}
+[102.576163] (-) TimerEvent: {}
+[102.676804] (-) TimerEvent: {}
+[102.777441] (-) TimerEvent: {}
+[102.878299] (-) TimerEvent: {}
+[102.979693] (-) TimerEvent: {}
+[103.080680] (-) TimerEvent: {}
+[103.181654] (-) TimerEvent: {}
+[103.282855] (-) TimerEvent: {}
+[103.383976] (-) TimerEvent: {}
+[103.484890] (-) TimerEvent: {}
+[103.586092] (-) TimerEvent: {}
+[103.687471] (-) TimerEvent: {}
+[103.788766] (-) TimerEvent: {}
+[103.889967] (-) TimerEvent: {}
+[103.991382] (-) TimerEvent: {}
+[104.092536] (-) TimerEvent: {}
+[104.193676] (-) TimerEvent: {}
+[104.295102] (-) TimerEvent: {}
+[104.396363] (-) TimerEvent: {}
+[104.497467] (-) TimerEvent: {}
+[104.598855] (-) TimerEvent: {}
+[104.700599] (-) TimerEvent: {}
+[104.801796] (-) TimerEvent: {}
+[104.902850] (-) TimerEvent: {}
+[105.004053] (-) TimerEvent: {}
+[105.105429] (-) TimerEvent: {}
+[105.206619] (-) TimerEvent: {}
+[105.307935] (-) TimerEvent: {}
+[105.409023] (-) TimerEvent: {}
+[105.510152] (-) TimerEvent: {}
+[105.611356] (-) TimerEvent: {}
+[105.712521] (-) TimerEvent: {}
+[105.813643] (-) TimerEvent: {}
+[105.914927] (-) TimerEvent: {}
+[106.016328] (-) TimerEvent: {}
+[106.117387] (-) TimerEvent: {}
+[106.218519] (-) TimerEvent: {}
+[106.319789] (-) TimerEvent: {}
+[106.420912] (-) TimerEvent: {}
+[106.522121] (-) TimerEvent: {}
+[106.623258] (-) TimerEvent: {}
+[106.724436] (-) TimerEvent: {}
+[106.825607] (-) TimerEvent: {}
+[106.926805] (-) TimerEvent: {}
+[107.028002] (-) TimerEvent: {}
+[107.129090] (-) TimerEvent: {}
+[107.230250] (-) TimerEvent: {}
+[107.331477] (-) TimerEvent: {}
+[107.432540] (-) TimerEvent: {}
+[107.533817] (-) TimerEvent: {}
+[107.634735] (-) TimerEvent: {}
+[107.735388] (-) TimerEvent: {}
+[107.835957] (-) TimerEvent: {}
+[107.936493] (-) TimerEvent: {}
+[108.037053] (-) TimerEvent: {}
+[108.137592] (-) TimerEvent: {}
+[108.238080] (-) TimerEvent: {}
+[108.338649] (-) TimerEvent: {}
+[108.439241] (-) TimerEvent: {}
+[108.539773] (-) TimerEvent: {}
+[108.640366] (-) TimerEvent: {}
+[108.740998] (-) TimerEvent: {}
+[108.841636] (-) TimerEvent: {}
+[108.942178] (-) TimerEvent: {}
+[109.042735] (-) TimerEvent: {}
+[109.143345] (-) TimerEvent: {}
+[109.244244] (-) TimerEvent: {}
+[109.344798] (-) TimerEvent: {}
+[109.445397] (-) TimerEvent: {}
+[109.545961] (-) TimerEvent: {}
+[109.646470] (-) TimerEvent: {}
+[109.747093] (-) TimerEvent: {}
+[109.847625] (-) TimerEvent: {}
+[109.948155] (-) TimerEvent: {}
+[110.048706] (-) TimerEvent: {}
+[110.149304] (-) TimerEvent: {}
+[110.249930] (-) TimerEvent: {}
+[110.350436] (-) TimerEvent: {}
+[110.451077] (-) TimerEvent: {}
+[110.551657] (-) TimerEvent: {}
+[110.652192] (-) TimerEvent: {}
+[110.752766] (-) TimerEvent: {}
+[110.853295] (-) TimerEvent: {}
+[110.953860] (-) TimerEvent: {}
+[111.054399] (-) TimerEvent: {}
+[111.154971] (-) TimerEvent: {}
+[111.255570] (-) TimerEvent: {}
+[111.356101] (-) TimerEvent: {}
+[111.456674] (-) TimerEvent: {}
+[111.557211] (-) TimerEvent: {}
+[111.657758] (-) TimerEvent: {}
+[111.758328] (-) TimerEvent: {}
+[111.858883] (-) TimerEvent: {}
+[111.959464] (-) TimerEvent: {}
+[112.060004] (-) TimerEvent: {}
+[112.160586] (-) TimerEvent: {}
+[112.261157] (-) TimerEvent: {}
+[112.361727] (-) TimerEvent: {}
+[112.462306] (-) TimerEvent: {}
+[112.562921] (-) TimerEvent: {}
+[112.663518] (-) TimerEvent: {}
+[112.764124] (-) TimerEvent: {}
+[112.864659] (-) TimerEvent: {}
+[112.965288] (-) TimerEvent: {}
+[113.065881] (-) TimerEvent: {}
+[113.166424] (-) TimerEvent: {}
+[113.267002] (-) TimerEvent: {}
+[113.367577] (-) TimerEvent: {}
+[113.468126] (-) TimerEvent: {}
+[113.568708] (-) TimerEvent: {}
+[113.669254] (-) TimerEvent: {}
+[113.769810] (-) TimerEvent: {}
+[113.870380] (-) TimerEvent: {}
+[113.970943] (-) TimerEvent: {}
+[114.071528] (-) TimerEvent: {}
+[114.172063] (-) TimerEvent: {}
+[114.272673] (-) TimerEvent: {}
+[114.373300] (-) TimerEvent: {}
+[114.473901] (-) TimerEvent: {}
+[114.574496] (-) TimerEvent: {}
+[114.675066] (-) TimerEvent: {}
+[114.775625] (-) TimerEvent: {}
+[114.876214] (-) TimerEvent: {}
+[114.976760] (-) TimerEvent: {}
+[115.077340] (-) TimerEvent: {}
+[115.177882] (-) TimerEvent: {}
+[115.278480] (-) TimerEvent: {}
+[115.378996] (-) TimerEvent: {}
+[115.479592] (-) TimerEvent: {}
+[115.580178] (-) TimerEvent: {}
+[115.680782] (-) TimerEvent: {}
+[115.781354] (-) TimerEvent: {}
+[115.881953] (-) TimerEvent: {}
+[115.982551] (-) TimerEvent: {}
+[116.083201] (-) TimerEvent: {}
+[116.183738] (-) TimerEvent: {}
+[116.284308] (-) TimerEvent: {}
+[116.384897] (-) TimerEvent: {}
+[116.485469] (-) TimerEvent: {}
+[116.586069] (-) TimerEvent: {}
+[116.686636] (-) TimerEvent: {}
+[116.787259] (-) TimerEvent: {}
+[116.887897] (-) TimerEvent: {}
+[116.988451] (-) TimerEvent: {}
+[117.088996] (-) TimerEvent: {}
+[117.189533] (-) TimerEvent: {}
+[117.290079] (-) TimerEvent: {}
+[117.390687] (-) TimerEvent: {}
+[117.491296] (-) TimerEvent: {}
+[117.591855] (-) TimerEvent: {}
+[117.692496] (-) TimerEvent: {}
+[117.793101] (-) TimerEvent: {}
+[117.893635] (-) TimerEvent: {}
+[117.994151] (-) TimerEvent: {}
+[118.094725] (-) TimerEvent: {}
+[118.195276] (-) TimerEvent: {}
+[118.295815] (-) TimerEvent: {}
+[118.396305] (-) TimerEvent: {}
+[118.496831] (-) TimerEvent: {}
+[118.597416] (-) TimerEvent: {}
+[118.698042] (-) TimerEvent: {}
+[118.798608] (-) TimerEvent: {}
+[118.899159] (-) TimerEvent: {}
+[118.999696] (-) TimerEvent: {}
+[119.100221] (-) TimerEvent: {}
+[119.200775] (-) TimerEvent: {}
+[119.301327] (-) TimerEvent: {}
+[119.401870] (-) TimerEvent: {}
+[119.502448] (-) TimerEvent: {}
+[119.602960] (-) TimerEvent: {}
+[119.703661] (-) TimerEvent: {}
+[119.804298] (-) TimerEvent: {}
+[119.904849] (-) TimerEvent: {}
+[120.005438] (-) TimerEvent: {}
+[120.105967] (-) TimerEvent: {}
+[120.206514] (-) TimerEvent: {}
+[120.307107] (-) TimerEvent: {}
+[120.407647] (-) TimerEvent: {}
+[120.508261] (-) TimerEvent: {}
+[120.608849] (-) TimerEvent: {}
+[120.709384] (-) TimerEvent: {}
+[120.809933] (-) TimerEvent: {}
+[120.910493] (-) TimerEvent: {}
+[121.011143] (-) TimerEvent: {}
+[121.111683] (-) TimerEvent: {}
+[121.212365] (-) TimerEvent: {}
+[121.312904] (-) TimerEvent: {}
+[121.413498] (-) TimerEvent: {}
+[121.514109] (-) TimerEvent: {}
+[121.614662] (-) TimerEvent: {}
+[121.715261] (-) TimerEvent: {}
+[121.815811] (-) TimerEvent: {}
+[121.916344] (-) TimerEvent: {}
+[122.016950] (-) TimerEvent: {}
+[122.117510] (-) TimerEvent: {}
+[122.218040] (-) TimerEvent: {}
+[122.318677] (-) TimerEvent: {}
+[122.419351] (-) TimerEvent: {}
+[122.519985] (-) TimerEvent: {}
+[122.620519] (-) TimerEvent: {}
+[122.721077] (-) TimerEvent: {}
+[122.821626] (-) TimerEvent: {}
+[122.922160] (-) TimerEvent: {}
+[123.022729] (-) TimerEvent: {}
+[123.123332] (-) TimerEvent: {}
+[123.223867] (-) TimerEvent: {}
+[123.324415] (-) TimerEvent: {}
+[123.424953] (-) TimerEvent: {}
+[123.525527] (-) TimerEvent: {}
+[123.626057] (-) TimerEvent: {}
+[123.726616] (-) TimerEvent: {}
+[123.827297] (-) TimerEvent: {}
+[123.927831] (-) TimerEvent: {}
+[124.028438] (-) TimerEvent: {}
+[124.129045] (-) TimerEvent: {}
+[124.229645] (-) TimerEvent: {}
+[124.330225] (-) TimerEvent: {}
+[124.430771] (-) TimerEvent: {}
+[124.531468] (-) TimerEvent: {}
+[124.632033] (-) TimerEvent: {}
+[124.732606] (-) TimerEvent: {}
+[124.833225] (-) TimerEvent: {}
+[124.933799] (-) TimerEvent: {}
+[125.034317] (-) TimerEvent: {}
+[125.134941] (-) TimerEvent: {}
+[125.235551] (-) TimerEvent: {}
+[125.336109] (-) TimerEvent: {}
+[125.436666] (-) TimerEvent: {}
+[125.537248] (-) TimerEvent: {}
+[125.637795] (-) TimerEvent: {}
+[125.738364] (-) TimerEvent: {}
+[125.838938] (-) TimerEvent: {}
+[125.939530] (-) TimerEvent: {}
+[126.040050] (-) TimerEvent: {}
+[126.140660] (-) TimerEvent: {}
+[126.241230] (-) TimerEvent: {}
+[126.341850] (-) TimerEvent: {}
+[126.442476] (-) TimerEvent: {}
+[126.543091] (-) TimerEvent: {}
+[126.643689] (-) TimerEvent: {}
+[126.744188] (-) TimerEvent: {}
+[126.844755] (-) TimerEvent: {}
+[126.945306] (-) TimerEvent: {}
+[127.045846] (-) TimerEvent: {}
+[127.146420] (-) TimerEvent: {}
+[127.246963] (-) TimerEvent: {}
+[127.347564] (-) TimerEvent: {}
+[127.448082] (-) TimerEvent: {}
+[127.548636] (-) TimerEvent: {}
+[127.649219] (-) TimerEvent: {}
+[127.749819] (-) TimerEvent: {}
+[127.850354] (-) TimerEvent: {}
+[127.950930] (-) TimerEvent: {}
+[128.051528] (-) TimerEvent: {}
+[128.152041] (-) TimerEvent: {}
+[128.252601] (-) TimerEvent: {}
+[128.353151] (-) TimerEvent: {}
+[128.453750] (-) TimerEvent: {}
+[128.554395] (-) TimerEvent: {}
+[128.654938] (-) TimerEvent: {}
+[128.755545] (-) TimerEvent: {}
+[128.856068] (-) TimerEvent: {}
+[128.956638] (-) TimerEvent: {}
+[129.057245] (-) TimerEvent: {}
+[129.157875] (-) TimerEvent: {}
+[129.258472] (-) TimerEvent: {}
+[129.358985] (-) TimerEvent: {}
+[129.459598] (-) TimerEvent: {}
+[129.560115] (-) TimerEvent: {}
+[129.660665] (-) TimerEvent: {}
+[129.761241] (-) TimerEvent: {}
+[129.861786] (-) TimerEvent: {}
+[129.962354] (-) TimerEvent: {}
+[130.062906] (-) TimerEvent: {}
+[130.163595] (-) TimerEvent: {}
+[130.264154] (-) TimerEvent: {}
+[130.364736] (-) TimerEvent: {}
+[130.465387] (-) TimerEvent: {}
+[130.566067] (-) TimerEvent: {}
+[130.666645] (-) TimerEvent: {}
+[130.767346] (-) TimerEvent: {}
+[130.867934] (-) TimerEvent: {}
+[130.968468] (-) TimerEvent: {}
+[131.068995] (-) TimerEvent: {}
+[131.169546] (-) TimerEvent: {}
+[131.270127] (-) TimerEvent: {}
+[131.370686] (-) TimerEvent: {}
+[131.471372] (-) TimerEvent: {}
+[131.571963] (-) TimerEvent: {}
+[131.672488] (-) TimerEvent: {}
+[131.773107] (-) TimerEvent: {}
+[131.873689] (-) TimerEvent: {}
+[131.974224] (-) TimerEvent: {}
+[132.074782] (-) TimerEvent: {}
+[132.175328] (-) TimerEvent: {}
+[132.275924] (-) TimerEvent: {}
+[132.376538] (-) TimerEvent: {}
+[132.477137] (-) TimerEvent: {}
+[132.577739] (-) TimerEvent: {}
+[132.678371] (-) TimerEvent: {}
+[132.778924] (-) TimerEvent: {}
+[132.879547] (-) TimerEvent: {}
+[132.980103] (-) TimerEvent: {}
+[133.080691] (-) TimerEvent: {}
+[133.181243] (-) TimerEvent: {}
+[133.281840] (-) TimerEvent: {}
+[133.382417] (-) TimerEvent: {}
+[133.482958] (-) TimerEvent: {}
+[133.583608] (-) TimerEvent: {}
+[133.684119] (-) TimerEvent: {}
+[133.784675] (-) TimerEvent: {}
+[133.885222] (-) TimerEvent: {}
+[133.985855] (-) TimerEvent: {}
+[134.086517] (-) TimerEvent: {}
+[134.187110] (-) TimerEvent: {}
+[134.287735] (-) TimerEvent: {}
+[134.388950] (-) TimerEvent: {}
+[134.489633] (-) TimerEvent: {}
+[134.590202] (-) TimerEvent: {}
+[134.690793] (-) TimerEvent: {}
+[134.791396] (-) TimerEvent: {}
+[134.886167] (robot_gazebo) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[134.891746] (-) TimerEvent: {}
+[134.925350] (robot_gazebo) StdoutLine: {'line': b'-- Looking for ignition-transport8 -- found version 8.2.1\n'}
+[134.929278] (robot_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-transport8\n'}
+[134.992160] (-) TimerEvent: {}
+[135.093396] (-) TimerEvent: {}
+[135.194510] (-) TimerEvent: {}
+[135.295869] (-) TimerEvent: {}
+[135.396880] (-) TimerEvent: {}
+[135.498212] (-) TimerEvent: {}
+[135.599876] (-) TimerEvent: {}
+[135.701126] (-) TimerEvent: {}
+[135.802187] (-) TimerEvent: {}
+[135.903609] (-) TimerEvent: {}
+[136.004570] (-) TimerEvent: {}
+[136.105151] (-) TimerEvent: {}
+[136.205707] (-) TimerEvent: {}
+[136.306308] (-) TimerEvent: {}
+[136.406882] (-) TimerEvent: {}
+[136.507529] (-) TimerEvent: {}
+[136.608042] (-) TimerEvent: {}
+[136.708643] (-) TimerEvent: {}
+[136.809218] (-) TimerEvent: {}
+[136.909749] (-) TimerEvent: {}
+[137.010430] (-) TimerEvent: {}
+[137.112130] (-) TimerEvent: {}
+[137.213182] (-) TimerEvent: {}
+[137.314716] (-) TimerEvent: {}
+[137.416055] (-) TimerEvent: {}
+[137.517736] (-) TimerEvent: {}
+[137.618946] (-) TimerEvent: {}
+[137.720318] (-) TimerEvent: {}
+[137.821333] (-) TimerEvent: {}
+[137.922623] (-) TimerEvent: {}
+[138.023942] (-) TimerEvent: {}
+[138.125020] (-) TimerEvent: {}
+[138.226080] (-) TimerEvent: {}
+[138.327678] (-) TimerEvent: {}
+[138.428734] (-) TimerEvent: {}
+[138.529720] (-) TimerEvent: {}
+[138.630884] (-) TimerEvent: {}
+[138.732125] (-) TimerEvent: {}
+[138.833403] (-) TimerEvent: {}
+[138.934550] (-) TimerEvent: {}
+[139.035875] (-) TimerEvent: {}
+[139.137335] (-) TimerEvent: {}
+[139.238620] (-) TimerEvent: {}
+[139.339879] (-) TimerEvent: {}
+[139.440969] (-) TimerEvent: {}
+[139.542132] (-) TimerEvent: {}
+[139.643291] (-) TimerEvent: {}
+[139.744285] (-) TimerEvent: {}
+[139.845382] (-) TimerEvent: {}
+[139.946576] (-) TimerEvent: {}
+[140.047906] (-) TimerEvent: {}
+[140.149210] (-) TimerEvent: {}
+[140.250449] (-) TimerEvent: {}
+[140.351618] (-) TimerEvent: {}
+[140.452916] (-) TimerEvent: {}
+[140.554191] (-) TimerEvent: {}
+[140.655352] (-) TimerEvent: {}
+[140.756713] (-) TimerEvent: {}
+[140.858107] (-) TimerEvent: {}
+[140.959260] (-) TimerEvent: {}
+[141.060261] (-) TimerEvent: {}
+[141.161565] (-) TimerEvent: {}
+[141.262791] (-) TimerEvent: {}
+[141.364176] (-) TimerEvent: {}
+[141.465442] (-) TimerEvent: {}
+[141.566549] (-) TimerEvent: {}
+[141.667834] (-) TimerEvent: {}
+[141.768975] (-) TimerEvent: {}
+[141.869983] (-) TimerEvent: {}
+[141.971313] (-) TimerEvent: {}
+[142.072413] (-) TimerEvent: {}
+[142.173474] (-) TimerEvent: {}
+[142.275197] (-) TimerEvent: {}
+[142.376265] (-) TimerEvent: {}
+[142.477314] (-) TimerEvent: {}
+[142.578297] (-) TimerEvent: {}
+[142.680196] (-) TimerEvent: {}
+[142.781198] (-) TimerEvent: {}
+[142.882317] (-) TimerEvent: {}
+[142.983682] (-) TimerEvent: {}
+[143.084628] (-) TimerEvent: {}
+[143.185254] (-) TimerEvent: {}
+[143.286370] (-) TimerEvent: {}
+[143.387725] (-) TimerEvent: {}
+[143.488875] (-) TimerEvent: {}
+[143.543758] (robot_gazebo) StdoutLine: {'line': b'-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") \n'}
+[143.589213] (-) TimerEvent: {}
+[143.690357] (-) TimerEvent: {}
+[143.791677] (-) TimerEvent: {}
+[143.892834] (-) TimerEvent: {}
+[143.993820] (-) TimerEvent: {}
+[144.095451] (-) TimerEvent: {}
+[144.196464] (-) TimerEvent: {}
+[144.297391] (-) TimerEvent: {}
+[144.397994] (-) TimerEvent: {}
+[144.498579] (-) TimerEvent: {}
+[144.599253] (-) TimerEvent: {}
+[144.699806] (-) TimerEvent: {}
+[144.800355] (-) TimerEvent: {}
+[144.900935] (-) TimerEvent: {}
+[145.001466] (-) TimerEvent: {}
+[145.102007] (-) TimerEvent: {}
+[145.202539] (-) TimerEvent: {}
+[145.303156] (-) TimerEvent: {}
+[145.403691] (-) TimerEvent: {}
+[145.504247] (-) TimerEvent: {}
+[145.604807] (-) TimerEvent: {}
+[145.705378] (-) TimerEvent: {}
+[145.805956] (-) TimerEvent: {}
+[145.906843] (-) TimerEvent: {}
+[146.007512] (-) TimerEvent: {}
+[146.108018] (-) TimerEvent: {}
+[146.208535] (-) TimerEvent: {}
+[146.309125] (-) TimerEvent: {}
+[146.409707] (-) TimerEvent: {}
+[146.510234] (-) TimerEvent: {}
+[146.610871] (-) TimerEvent: {}
+[146.711520] (-) TimerEvent: {}
+[146.812010] (-) TimerEvent: {}
+[146.912569] (-) TimerEvent: {}
+[146.971433] (robot_gazebo) StdoutLine: {'line': b'-- Config-file not installed for ZeroMQ -- checking for pkg-config\n'}
+[146.980816] (robot_gazebo) StdoutLine: {'line': b"-- Checking for module 'libzmq >= 4'\n"}
+[147.013240] (-) TimerEvent: {}
+[147.114156] (-) TimerEvent: {}
+[147.215464] (-) TimerEvent: {}
+[147.316659] (-) TimerEvent: {}
+[147.328295] (robot_gazebo) StdoutLine: {'line': b'--   Found libzmq , version 4.3.4\n'}
+[147.417011] (-) TimerEvent: {}
+[147.518350] (-) TimerEvent: {}
+[147.619812] (-) TimerEvent: {}
+[147.713407] (robot_gazebo) StdoutLine: {'line': b"-- Checking for module 'uuid'\n"}
+[147.720162] (-) TimerEvent: {}
+[147.821534] (-) TimerEvent: {}
+[147.854157] (robot_gazebo) StdoutLine: {'line': b'--   Found uuid, version 2.37.2\n'}
+[147.921904] (-) TimerEvent: {}
+[148.023381] (-) TimerEvent: {}
+[148.124811] (-) TimerEvent: {}
+[148.202958] (robot_gazebo) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[148.207210] (robot_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-msgs5\n'}
+[148.225029] (-) TimerEvent: {}
+[148.326222] (-) TimerEvent: {}
+[148.427705] (-) TimerEvent: {}
+[148.529263] (-) TimerEvent: {}
+[148.630421] (-) TimerEvent: {}
+[148.731733] (-) TimerEvent: {}
+[148.832712] (-) TimerEvent: {}
+[148.933772] (-) TimerEvent: {}
+[149.035297] (-) TimerEvent: {}
+[149.136182] (-) TimerEvent: {}
+[149.236740] (-) TimerEvent: {}
+[149.337282] (-) TimerEvent: {}
+[149.437840] (-) TimerEvent: {}
+[149.538479] (-) TimerEvent: {}
+[149.638999] (-) TimerEvent: {}
+[149.739611] (-) TimerEvent: {}
+[149.840109] (-) TimerEvent: {}
+[149.940681] (-) TimerEvent: {}
+[150.041417] (-) TimerEvent: {}
+[150.141974] (-) TimerEvent: {}
+[150.242551] (-) TimerEvent: {}
+[150.343217] (-) TimerEvent: {}
+[150.443787] (-) TimerEvent: {}
+[150.544587] (-) TimerEvent: {}
+[150.645164] (-) TimerEvent: {}
+[150.745717] (-) TimerEvent: {}
+[150.846305] (-) TimerEvent: {}
+[150.946861] (-) TimerEvent: {}
+[151.047583] (-) TimerEvent: {}
+[151.148270] (-) TimerEvent: {}
+[151.248818] (-) TimerEvent: {}
+[151.349366] (-) TimerEvent: {}
+[151.449919] (-) TimerEvent: {}
+[151.550496] (-) TimerEvent: {}
+[151.651154] (-) TimerEvent: {}
+[151.674382] (robot_gazebo) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[151.714459] (robot_gazebo) StdoutLine: {'line': b"-- Checking for module 'tinyxml2'\n"}
+[151.751231] (-) TimerEvent: {}
+[151.753977] (robot_gazebo) StdoutLine: {'line': b'--   Found tinyxml2, version 9.0.0\n'}
+[151.851476] (-) TimerEvent: {}
+[151.855460] (robot_gazebo) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[151.875123] (robot_gazebo) StdoutLine: {'line': b'-- Looking for ignition-common3 -- found version 3.14.0\n'}
+[151.876345] (robot_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-common3\n'}
+[151.895191] (robot_gazebo) StdoutLine: {'line': b'-- Looking for dlfcn.h - found\n'}
+[151.895558] (robot_gazebo) StdoutLine: {'line': b'-- Looking for libdl - found\n'}
+[151.951669] (-) TimerEvent: {}
+[152.052252] (-) TimerEvent: {}
+[152.121257] (robot_gazebo) StdoutLine: {'line': b'-- Searching for <ignition-common3> component [graphics]\n'}
+[152.127517] (robot_gazebo) StdoutLine: {'line': b'-- Looking for ignition-common3-graphics -- found version 3.14.0\n'}
+[152.129962] (robot_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-common3-graphics\n'}
+[152.133381] (robot_gazebo) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[152.152698] (-) TimerEvent: {}
+[152.169991] (robot_gazebo) StdoutLine: {'line': b'-- Looking for ignition-fuel_tools4 -- found version 4.4.0\n'}
+[152.173619] (robot_gazebo) StdoutLine: {'line': b'-- Searching for dependencies of ignition-fuel_tools4\n'}
+[152.252892] (-) TimerEvent: {}
+[152.353451] (-) TimerEvent: {}
+[152.454217] (-) TimerEvent: {}
+[152.555189] (-) TimerEvent: {}
+[152.655740] (-) TimerEvent: {}
+[152.756307] (-) TimerEvent: {}
+[152.856879] (-) TimerEvent: {}
+[152.957428] (-) TimerEvent: {}
+[153.058010] (-) TimerEvent: {}
+[153.158560] (-) TimerEvent: {}
+[153.259188] (-) TimerEvent: {}
+[153.359712] (-) TimerEvent: {}
+[153.460234] (-) TimerEvent: {}
+[153.560817] (-) TimerEvent: {}
+[153.661371] (-) TimerEvent: {}
+[153.761893] (-) TimerEvent: {}
+[153.862483] (-) TimerEvent: {}
+[153.963107] (-) TimerEvent: {}
+[154.063756] (-) TimerEvent: {}
+[154.164348] (-) TimerEvent: {}
+[154.264961] (-) TimerEvent: {}
+[154.365524] (-) TimerEvent: {}
+[154.466115] (-) TimerEvent: {}
+[154.566747] (-) TimerEvent: {}
+[154.667400] (-) TimerEvent: {}
+[154.767987] (-) TimerEvent: {}
+[154.868626] (-) TimerEvent: {}
+[154.969419] (-) TimerEvent: {}
+[155.070065] (-) TimerEvent: {}
+[155.170809] (-) TimerEvent: {}
+[155.271667] (-) TimerEvent: {}
+[155.372938] (-) TimerEvent: {}
+[155.409655] (robot_gazebo) StdoutLine: {'line': b"-- Checking for module 'jsoncpp'\n"}
+[155.448970] (robot_gazebo) StdoutLine: {'line': b'--   Found jsoncpp, version 1.9.5\n'}
+[155.473146] (-) TimerEvent: {}
+[155.564819] (robot_gazebo) StdoutLine: {'line': b"-- Checking for module 'libzip'\n"}
+[155.573570] (-) TimerEvent: {}
+[155.644464] (robot_gazebo) StdoutLine: {'line': b'--   Found libzip, version 1.7.3\n'}
+[155.673771] (-) TimerEvent: {}
+[155.737498] (robot_gazebo) StdoutLine: {'line': b'-- Looking for ignition-common3 -- found version 3.14.0\n'}
+[155.738208] (robot_gazebo) StdoutLine: {'line': b'-- Looking for ignition-math6 -- found version 6.15.1\n'}
+[155.739102] (robot_gazebo) StdoutLine: {'line': b'-- Looking for ignition-msgs5 -- found version 5.8.1\n'}
+[155.774054] (-) TimerEvent: {}
+[155.811956] (robot_gazebo) StdoutLine: {'line': b'-- Gazebo version: 11.10\n'}
+[155.857602] (robot_gazebo) StdoutLine: {'line': b'-- Found xacro: 2.0.13 (/opt/ros/humble/share/xacro/cmake)\n'}
+[155.861995] (robot_gazebo) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[155.874710] (-) TimerEvent: {}
+[155.975808] (-) TimerEvent: {}
+[156.076313] (-) TimerEvent: {}
+[156.177064] (-) TimerEvent: {}
+[156.278237] (-) TimerEvent: {}
+[156.326380] (robot_gazebo) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[156.326844] (robot_gazebo) StdoutLine: {'line': b'-- Configured cppcheck include dirs: \n'}
+[156.327073] (robot_gazebo) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[156.330264] (robot_gazebo) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[156.336472] (robot_gazebo) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[156.339853] (robot_gazebo) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[156.363246] (robot_gazebo) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[156.363565] (robot_gazebo) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[156.366756] (robot_gazebo) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[156.378752] (-) TimerEvent: {}
+[156.395045] (robot_gazebo) StdoutLine: {'line': b'-- Configuring done\n'}
+[156.479199] (-) TimerEvent: {}
+[156.498154] (robot_gazebo) StdoutLine: {'line': b'-- Generating done\n'}
+[156.520056] (robot_gazebo) StdoutLine: {'line': b'-- Build files have been written to: /home/daemon888/my_ros2_ws/build/robot_gazebo\n'}
+[156.550505] (robot_gazebo) CommandEnded: {'returncode': 0}
+[156.552367] (robot_gazebo) JobProgress: {'identifier': 'robot_gazebo', 'progress': 'build'}
+[156.554623] (robot_gazebo) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/daemon888/my_ros2_ws/build/robot_gazebo', '--', '-j4', '-l4'], 'cwd': '/home/daemon888/my_ros2_ws/build/robot_gazebo', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'daemon888'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('WT_PROFILE_ID', '{4ff56d04-d9cf-57ea-bae2-ad396374e7e3}'), ('HOME', '/home/daemon888'), ('OLDPWD', '/home/daemon888'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/daemon888/my_ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'daemon888'), ('NAME', 'DESKTOP-JP8TD69'), ('WSL_INTEROP', '/run/WSL/144_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files (x86)/Cuminas/Document Express DjVu Plug-in/:/mnt/c/Program Files (x86)/VMware/VMware Player/bin/:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/dotnet/:/mnt/c/sqlite3:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Program Files/CMake/bin:/mnt/c/ProgramData/chocolatey/lib/winlibs/tools/mingw64/bin:/mnt/c/Program Files/Meson/:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files (x86)/GTK2-Runtime/bin:/mnt/c/Program Files/Conan/conan:/mnt/c/Users/admin/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/admin/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/MinGW/bin:/mnt/c/msys64/ucrt64/bin:/mnt/c/Users/admin/AppData/Local/Microsoft/WinGet/Packages/Genivia.ugrep_Microsoft.Winget.Source_8wekyb3d8bbwe:/mnt/c/Users/admin/AppData/Local/Microsoft/WinGet/Packages/ezwinports.make_Microsoft.Winget.Source_8wekyb3d8bbwe/bin:/mnt/c/Program Files (x86)/Dr. Memory/bin/:/mnt/c/Users/admin/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0/LocalCache/local-packages/Python311/Scripts:/mnt/c/Program Files/Git/usr/bin/vim.exe:/mnt/c/ProgramData/mingw64/mingw64/bin:/snap/bin'), ('WT_SESSION', 'b99c76a9-1081-436c-a27a-b49a16fa3864'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/daemon888/my_ros2_ws/install/sllidar_ros2:/home/daemon888/my_ros2_ws/install/robot_gazebo:/home/daemon888/my_ros2_ws/install/robot_description:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/daemon888/my_ros2_ws/build/robot_gazebo'), ('TURTLEBOT3_MODEL', 'waffle'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/daemon888/my_ros2_ws/build/robot_bringup:/home/daemon888/my_ros2_ws/install/robot_bringup/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/daemon888/my_ros2_ws/install/sllidar_ros2:/home/daemon888/my_ros2_ws/install/robot_gazebo:/home/daemon888/my_ros2_ws/install/robot_description:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble'), ('WSLENV', 'WT_SESSION:WT_PROFILE_ID:')]), 'shell': False}
+[156.580234] (-) TimerEvent: {}
+[156.661027] (robot_gazebo) CommandEnded: {'returncode': 0}
+[156.663313] (robot_gazebo) JobProgress: {'identifier': 'robot_gazebo', 'progress': 'install'}
+[156.665344] (robot_gazebo) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/daemon888/my_ros2_ws/build/robot_gazebo'], 'cwd': '/home/daemon888/my_ros2_ws/build/robot_gazebo', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'daemon888'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('WT_PROFILE_ID', '{4ff56d04-d9cf-57ea-bae2-ad396374e7e3}'), ('HOME', '/home/daemon888'), ('OLDPWD', '/home/daemon888'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/daemon888/my_ros2_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'daemon888'), ('NAME', 'DESKTOP-JP8TD69'), ('WSL_INTEROP', '/run/WSL/144_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Program Files (x86)/Cuminas/Document Express DjVu Plug-in/:/mnt/c/Program Files (x86)/VMware/VMware Player/bin/:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/dotnet/:/mnt/c/sqlite3:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Program Files/CMake/bin:/mnt/c/ProgramData/chocolatey/lib/winlibs/tools/mingw64/bin:/mnt/c/Program Files/Meson/:/mnt/c/Program Files/Git/cmd:/mnt/c/Program Files (x86)/GTK2-Runtime/bin:/mnt/c/Program Files/Conan/conan:/mnt/c/Users/admin/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/admin/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/MinGW/bin:/mnt/c/msys64/ucrt64/bin:/mnt/c/Users/admin/AppData/Local/Microsoft/WinGet/Packages/Genivia.ugrep_Microsoft.Winget.Source_8wekyb3d8bbwe:/mnt/c/Users/admin/AppData/Local/Microsoft/WinGet/Packages/ezwinports.make_Microsoft.Winget.Source_8wekyb3d8bbwe/bin:/mnt/c/Program Files (x86)/Dr. Memory/bin/:/mnt/c/Users/admin/AppData/Local/Packages/PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0/LocalCache/local-packages/Python311/Scripts:/mnt/c/Program Files/Git/usr/bin/vim.exe:/mnt/c/ProgramData/mingw64/mingw64/bin:/snap/bin'), ('WT_SESSION', 'b99c76a9-1081-436c-a27a-b49a16fa3864'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/daemon888/my_ros2_ws/install/sllidar_ros2:/home/daemon888/my_ros2_ws/install/robot_gazebo:/home/daemon888/my_ros2_ws/install/robot_description:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PWD', '/home/daemon888/my_ros2_ws/build/robot_gazebo'), ('TURTLEBOT3_MODEL', 'waffle'), ('XDG_DATA_DIRS', '/usr/local/share:/usr/share:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/daemon888/my_ros2_ws/build/robot_bringup:/home/daemon888/my_ros2_ws/install/robot_bringup/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('CMAKE_PREFIX_PATH', '/home/daemon888/my_ros2_ws/install/sllidar_ros2:/home/daemon888/my_ros2_ws/install/robot_gazebo:/home/daemon888/my_ros2_ws/install/robot_description:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble'), ('WSLENV', 'WT_SESSION:WT_PROFILE_ID:')]), 'shell': False}
+[156.680469] (-) TimerEvent: {}
+[156.683832] (robot_gazebo) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[156.685465] (robot_gazebo) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[156.686562] (robot_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/ament_index/resource_index/package_run_dependencies/robot_gazebo\n'}
+[156.687622] (robot_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/ament_index/resource_index/parent_prefix_path/robot_gazebo\n'}
+[156.688429] (robot_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/environment/ament_prefix_path.sh\n'}
+[156.689233] (robot_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/environment/ament_prefix_path.dsv\n'}
+[156.690068] (robot_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/environment/path.sh\n'}
+[156.690840] (robot_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/environment/path.dsv\n'}
+[156.691621] (robot_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/local_setup.bash\n'}
+[156.692399] (robot_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/local_setup.sh\n'}
+[156.693168] (robot_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/local_setup.zsh\n'}
+[156.694047] (robot_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/local_setup.dsv\n'}
+[156.694318] (robot_gazebo) StdoutLine: {'line': b'-- Symlinking: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/package.dsv\n'}
+[156.717529] (robot_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/ament_index/resource_index/packages/robot_gazebo\n'}
+[156.718009] (robot_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/cmake/robot_gazeboConfig.cmake\n'}
+[156.718591] (robot_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/cmake/robot_gazeboConfig-version.cmake\n'}
+[156.719240] (robot_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/package.xml\n'}
+[156.720915] (robot_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/launch/gazebo.launch.py\n'}
+[156.721568] (robot_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/launch/gazebo.launch.txt\n'}
+[156.728328] (robot_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/launch/gazebo.txt\n'}
+[156.728781] (robot_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/urdf/robot_gazebo.urdf.xacro\n'}
+[156.729795] (robot_gazebo) StdoutLine: {'line': b'-- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/worlds/cones.sdf\n'}
+[156.734955] (robot_gazebo) CommandEnded: {'returncode': 0}
+[156.768458] (robot_gazebo) JobEnded: {'identifier': 'robot_gazebo', 'rc': 0}
+[156.772517] (-) EventReactorShutdown: {}

@@ -1,0 +1,36 @@
+[0.939s] Invoking command in '/home/daemon888/my_ros2_ws/build/robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble /usr/bin/cmake --build /home/daemon888/my_ros2_ws/build/robot_description -- -j4 -l4
+[3.132s] Invoked command in '/home/daemon888/my_ros2_ws/build/robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble /usr/bin/cmake --build /home/daemon888/my_ros2_ws/build/robot_description -- -j4 -l4
+[3.377s] Invoking command in '/home/daemon888/my_ros2_ws/build/robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble /usr/bin/cmake --install /home/daemon888/my_ros2_ws/build/robot_description
+[3.479s] -- Install configuration: ""
+[3.576s] -- Execute custom install script
+[3.576s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/ament_index/resource_index/package_run_dependencies/robot_description
+[3.609s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/ament_index/resource_index/parent_prefix_path/robot_description
+[3.616s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/environment/ament_prefix_path.sh
+[3.617s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/environment/ament_prefix_path.dsv
+[3.621s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/environment/path.sh
+[3.622s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/environment/path.dsv
+[3.627s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/local_setup.bash
+[3.628s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/local_setup.sh
+[3.631s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/local_setup.zsh
+[3.634s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/local_setup.dsv
+[3.635s] -- Symlinking: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/package.dsv
+[3.924s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/ament_index/resource_index/packages/robot_description
+[3.924s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/cmake/robot_descriptionConfig.cmake
+[3.925s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/cmake/robot_descriptionConfig-version.cmake
+[3.964s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/package.xml
+[3.964s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/launch/display.launch.py
+[3.982s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/launch/gazebo.launch.py
+[4.082s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/launch/ign.launch.py
+[4.222s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/urdf/macros/camera.xacro
+[4.224s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/urdf/macros/cube_holder.xacro
+[4.226s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/urdf/macros/lidar.xacro
+[4.239s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/urdf/macros/robot_gazebo.xacro
+[4.245s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/urdf/macros/ros2_controls.xacro
+[4.246s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/urdf/macros/wheel.xacro
+[4.258s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/urdf/robot.urdf
+[4.258s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/urdf/robot.urdf.xacro
+[4.260s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/urdf/urdf_file/robot_df.urdf
+[4.287s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/worlds/cones.sdf
+[4.296s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/config/bridge_config.yaml
+[4.324s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/config/controller.yaml
+[5.055s] Invoked command in '/home/daemon888/my_ros2_ws/build/robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble /usr/bin/cmake --install /home/daemon888/my_ros2_ws/build/robot_description

@@ -1,0 +1,83 @@
+[16.489s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[16.490s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=4, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7211ab05a800>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7211ab059e40>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7211ab059e40>>, mixin_verb=('build',))
+[22.855s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[22.856s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[22.856s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[22.857s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[22.857s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[22.857s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[22.858s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/daemon888/my_ros2_ws/src/robot_gazebo'
+[22.859s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[22.859s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[22.860s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[22.860s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[22.861s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[22.861s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[22.862s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[22.862s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[22.862s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[23.085s] DEBUG:colcon.colcon_core.package_identification:Package '.' with type 'ros.ament_cmake' and name 'robot_gazebo'
+[23.086s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[23.086s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[23.087s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[23.087s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[23.087s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[23.676s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[23.676s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[23.876s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 4 installed packages in /home/daemon888/my_ros2_ws/install
+[23.937s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 438 installed packages in /opt/ros/humble
+[23.943s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[29.850s] Level 5:colcon.colcon_core.verb:set package 'robot_gazebo' build argument 'cmake_args' from command line to 'None'
+[29.850s] Level 5:colcon.colcon_core.verb:set package 'robot_gazebo' build argument 'cmake_target' from command line to 'None'
+[29.850s] Level 5:colcon.colcon_core.verb:set package 'robot_gazebo' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[29.850s] Level 5:colcon.colcon_core.verb:set package 'robot_gazebo' build argument 'cmake_clean_cache' from command line to 'False'
+[29.850s] Level 5:colcon.colcon_core.verb:set package 'robot_gazebo' build argument 'cmake_clean_first' from command line to 'False'
+[29.850s] Level 5:colcon.colcon_core.verb:set package 'robot_gazebo' build argument 'cmake_force_configure' from command line to 'False'
+[29.851s] Level 5:colcon.colcon_core.verb:set package 'robot_gazebo' build argument 'ament_cmake_args' from command line to 'None'
+[29.851s] Level 5:colcon.colcon_core.verb:set package 'robot_gazebo' build argument 'catkin_cmake_args' from command line to 'None'
+[29.851s] Level 5:colcon.colcon_core.verb:set package 'robot_gazebo' build argument 'catkin_skip_building_tests' from command line to 'False'
+[29.851s] DEBUG:colcon.colcon_core.verb:Building package 'robot_gazebo' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/daemon888/my_ros2_ws/src/robot_gazebo/build/robot_gazebo', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/daemon888/my_ros2_ws/src/robot_gazebo/install/robot_gazebo', 'merge_install': False, 'path': '/home/daemon888/my_ros2_ws/src/robot_gazebo', 'symlink_install': False, 'test_result_base': None}
+[29.851s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[29.854s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[29.854s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/daemon888/my_ros2_ws/src/robot_gazebo' with build type 'ament_cmake'
+[29.854s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/daemon888/my_ros2_ws/src/robot_gazebo'
+[30.031s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[30.032s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[30.032s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[30.138s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/daemon888/my_ros2_ws/src/robot_gazebo/build/robot_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble /usr/bin/cmake /home/daemon888/my_ros2_ws/src/robot_gazebo -DCMAKE_INSTALL_PREFIX=/home/daemon888/my_ros2_ws/src/robot_gazebo/install/robot_gazebo
+[216.172s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete was interrupted
+[216.183s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete again
+[216.225s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/daemon888/my_ros2_ws/src/robot_gazebo/build/robot_gazebo' returned '-2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble /usr/bin/cmake /home/daemon888/my_ros2_ws/src/robot_gazebo -DCMAKE_INSTALL_PREFIX=/home/daemon888/my_ros2_ws/src/robot_gazebo/install/robot_gazebo
+[216.245s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_gazebo)
+[216.492s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/src/robot_gazebo/install/robot_gazebo' for CMake module files
+[216.495s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/src/robot_gazebo/install/robot_gazebo' for CMake config files
+[216.496s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/src/robot_gazebo/install/robot_gazebo/bin'
+[216.497s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/src/robot_gazebo/install/robot_gazebo/lib/pkgconfig/robot_gazebo.pc'
+[216.498s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/src/robot_gazebo/install/robot_gazebo/lib/python3.10/site-packages'
+[216.500s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/src/robot_gazebo/install/robot_gazebo/bin'
+[216.501s] INFO:colcon.colcon_core.shell:Creating package script '/home/daemon888/my_ros2_ws/src/robot_gazebo/install/robot_gazebo/share/robot_gazebo/package.ps1'
+[216.562s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/daemon888/my_ros2_ws/src/robot_gazebo/install/robot_gazebo/share/robot_gazebo/package.dsv'
+[216.593s] INFO:colcon.colcon_core.shell:Creating package script '/home/daemon888/my_ros2_ws/src/robot_gazebo/install/robot_gazebo/share/robot_gazebo/package.sh'
+[216.598s] INFO:colcon.colcon_core.shell:Creating package script '/home/daemon888/my_ros2_ws/src/robot_gazebo/install/robot_gazebo/share/robot_gazebo/package.bash'
+[216.644s] INFO:colcon.colcon_core.shell:Creating package script '/home/daemon888/my_ros2_ws/src/robot_gazebo/install/robot_gazebo/share/robot_gazebo/package.zsh'
+[216.684s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/daemon888/my_ros2_ws/src/robot_gazebo/install/robot_gazebo/share/colcon-core/packages/robot_gazebo)
+[216.700s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished
+[216.700s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[216.702s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[216.702s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[217.145s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[217.146s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[217.146s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[217.146s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[217.146s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.FileNotFound: Failed to connect to socket /run/user/1000/bus: No such file or directory
+[217.147s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[217.147s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/daemon888/my_ros2_ws/src/robot_gazebo/install/local_setup.ps1'
+[217.165s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/daemon888/my_ros2_ws/src/robot_gazebo/install/_local_setup_util_ps1.py'
+[217.184s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/daemon888/my_ros2_ws/src/robot_gazebo/install/setup.ps1'
+[217.208s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/daemon888/my_ros2_ws/src/robot_gazebo/install/local_setup.sh'
+[217.210s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/daemon888/my_ros2_ws/src/robot_gazebo/install/_local_setup_util_sh.py'
+[217.212s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/daemon888/my_ros2_ws/src/robot_gazebo/install/setup.sh'
+[217.216s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/daemon888/my_ros2_ws/src/robot_gazebo/install/local_setup.bash'
+[217.241s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/daemon888/my_ros2_ws/src/robot_gazebo/install/setup.bash'
+[217.244s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/daemon888/my_ros2_ws/src/robot_gazebo/install/local_setup.zsh'
+[217.261s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/daemon888/my_ros2_ws/src/robot_gazebo/install/setup.zsh'

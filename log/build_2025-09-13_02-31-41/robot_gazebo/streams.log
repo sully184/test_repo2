@@ -1,0 +1,26 @@
+[3.505s] Invoking command in '/home/daemon888/my_ros2_ws/build/robot_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble /usr/bin/cmake --build /home/daemon888/my_ros2_ws/build/robot_gazebo -- -j4 -l4
+[24.637s] Invoked command in '/home/daemon888/my_ros2_ws/build/robot_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble /usr/bin/cmake --build /home/daemon888/my_ros2_ws/build/robot_gazebo -- -j4 -l4
+[24.751s] Invoking command in '/home/daemon888/my_ros2_ws/build/robot_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble /usr/bin/cmake --install /home/daemon888/my_ros2_ws/build/robot_gazebo
+[24.770s] -- Install configuration: ""
+[24.899s] -- Execute custom install script
+[24.899s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/ament_index/resource_index/package_run_dependencies/robot_gazebo
+[24.950s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/ament_index/resource_index/parent_prefix_path/robot_gazebo
+[24.953s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/environment/ament_prefix_path.sh
+[24.956s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/environment/ament_prefix_path.dsv
+[24.958s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/environment/path.sh
+[24.960s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/environment/path.dsv
+[24.964s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/local_setup.bash
+[24.967s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/local_setup.sh
+[24.969s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/local_setup.zsh
+[24.975s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/local_setup.dsv
+[24.976s] -- Symlinking: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/package.dsv
+[25.072s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/ament_index/resource_index/packages/robot_gazebo
+[25.182s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/cmake/robot_gazeboConfig.cmake
+[25.183s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/cmake/robot_gazeboConfig-version.cmake
+[25.184s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/package.xml
+[25.233s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/launch/gazebo.launch.py
+[25.234s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/launch/gazebo.launch.txt
+[25.234s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/launch/gazebo.txt
+[25.469s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/urdf/robot_gazebo.urdf.xacro
+[25.497s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/worlds/cones.sdf
+[25.540s] Invoked command in '/home/daemon888/my_ros2_ws/build/robot_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble /usr/bin/cmake --install /home/daemon888/my_ros2_ws/build/robot_gazebo

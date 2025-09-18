@@ -1,0 +1,18 @@
+[2.120s] Invoking command in '/home/daemon888/my_ros2_ws/build/robot_bringup': PYTHONPATH=/home/daemon888/my_ros2_ws/build/robot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/daemon888/my_ros2_ws/install/robot_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/daemon888/my_ros2_ws/build/robot_bringup/build --no-deps symlink_data --force
+[3.129s] running develop
+[3.699s] running egg_info
+[3.700s] writing robot_bringup.egg-info/PKG-INFO
+[3.700s] writing dependency_links to robot_bringup.egg-info/dependency_links.txt
+[3.700s] writing entry points to robot_bringup.egg-info/entry_points.txt
+[3.701s] writing requirements to robot_bringup.egg-info/requires.txt
+[3.702s] writing top-level names to robot_bringup.egg-info/top_level.txt
+[3.706s] reading manifest file 'robot_bringup.egg-info/SOURCES.txt'
+[3.708s] writing manifest file 'robot_bringup.egg-info/SOURCES.txt'
+[3.711s] running build_ext
+[3.712s] Creating /home/daemon888/my_ros2_ws/install/robot_bringup/lib/python3.10/site-packages/robot-bringup.egg-link (link to .)
+[3.715s] 
+[3.715s] Installed /home/daemon888/my_ros2_ws/build/robot_bringup
+[3.715s] running symlink_data
+[3.716s] symbolically linking /home/daemon888/my_ros2_ws/build/robot_bringup/resource/robot_bringup -> /home/daemon888/my_ros2_ws/install/robot_bringup/share/ament_index/resource_index/packages
+[3.717s] symbolically linking /home/daemon888/my_ros2_ws/build/robot_bringup/package.xml -> /home/daemon888/my_ros2_ws/install/robot_bringup/share/robot_bringup
+[3.796s] Invoked command in '/home/daemon888/my_ros2_ws/build/robot_bringup' returned '0': PYTHONPATH=/home/daemon888/my_ros2_ws/build/robot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/daemon888/my_ros2_ws/install/robot_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/daemon888/my_ros2_ws/build/robot_bringup/build --no-deps symlink_data --force

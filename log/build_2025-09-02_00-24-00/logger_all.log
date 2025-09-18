@@ -1,0 +1,329 @@
+[10.063s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[10.063s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=4, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x77dc07856b00>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x77dc07856140>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x77dc07856140>>, mixin_verb=('build',))
+[16.061s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[16.062s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[16.062s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[16.062s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[16.062s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[16.062s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[16.062s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/daemon888/my_ros2_ws'
+[16.063s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[16.063s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[16.063s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[16.064s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[16.064s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[16.064s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[16.064s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[16.064s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[16.065s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[16.226s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[16.227s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[16.227s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[16.227s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[16.227s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[16.258s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[16.259s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[16.259s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[16.259s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[16.259s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[16.260s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[16.260s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[16.260s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[16.260s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[16.261s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[16.261s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[16.261s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[16.261s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[16.261s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[16.261s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[16.261s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[16.262s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[16.262s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[16.262s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[16.262s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[16.262s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[16.262s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[16.262s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[16.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extensions ['ignore', 'ignore_ament_install']
+[16.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extension 'ignore'
+[16.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extension 'ignore_ament_install'
+[16.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extensions ['colcon_pkg']
+[16.277s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extension 'colcon_pkg'
+[16.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extensions ['colcon_meta']
+[16.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extension 'colcon_meta'
+[16.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extensions ['ros']
+[16.278s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_bringup) by extension 'ros'
+[16.285s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_bringup' with type 'ros.ament_python' and name 'robot_bringup'
+[16.285s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extensions ['ignore', 'ignore_ament_install']
+[16.285s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'ignore'
+[16.286s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'ignore_ament_install'
+[16.286s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extensions ['colcon_pkg']
+[16.286s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'colcon_pkg'
+[16.286s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extensions ['colcon_meta']
+[16.286s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'colcon_meta'
+[16.286s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extensions ['ros']
+[16.286s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_description) by extension 'ros'
+[16.288s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_description' with type 'ros.ament_cmake' and name 'robot_description'
+[16.313s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_gazebo) by extensions ['ignore', 'ignore_ament_install']
+[16.314s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_gazebo) by extension 'ignore'
+[16.314s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_gazebo) by extension 'ignore_ament_install'
+[16.314s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_gazebo) by extensions ['colcon_pkg']
+[16.314s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_gazebo) by extension 'colcon_pkg'
+[16.314s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_gazebo) by extensions ['colcon_meta']
+[16.315s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_gazebo) by extension 'colcon_meta'
+[16.315s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_gazebo) by extensions ['ros']
+[16.315s] Level 1:colcon.colcon_core.package_identification:_identify(src/robot_gazebo) by extension 'ros'
+[16.317s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robot_gazebo' with type 'ros.ament_cmake' and name 'robot_gazebo'
+[16.317s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extensions ['ignore', 'ignore_ament_install']
+[16.318s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extension 'ignore'
+[16.318s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extension 'ignore_ament_install'
+[16.318s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extensions ['colcon_pkg']
+[16.318s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extension 'colcon_pkg'
+[16.318s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extensions ['colcon_meta']
+[16.318s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extension 'colcon_meta'
+[16.318s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extensions ['ros']
+[16.319s] Level 1:colcon.colcon_core.package_identification:_identify(src/sllidar_ros2) by extension 'ros'
+[16.342s] DEBUG:colcon.colcon_core.package_identification:Package 'src/sllidar_ros2' with type 'ros.ament_cmake' and name 'sllidar_ros2'
+[16.342s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[16.342s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[16.342s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[16.342s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[16.342s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[17.040s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[17.040s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[17.099s] WARNING:colcon.colcon_core.prefix_path.colcon:The path '/home/daemon888/my_ros2_ws/src/install' in the environment variable COLCON_PREFIX_PATH doesn't exist
+[17.167s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/daemon888/my_ros2_ws/src/install/sllidar_ros2' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[17.167s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/daemon888/my_ros2_ws/src/install/robot_gazebo' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[17.168s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/daemon888/my_ros2_ws/src/install/robot_description' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[17.168s] WARNING:colcon.colcon_ros.prefix_path.ament:The path '/home/daemon888/my_ros2_ws/src/install/robot_bringup' in the environment variable AMENT_PREFIX_PATH doesn't exist
+[17.170s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/daemon888/my_ros2_ws/src/install/sllidar_ros2' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[17.170s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/daemon888/my_ros2_ws/src/install/robot_gazebo' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[17.171s] WARNING:colcon.colcon_ros.prefix_path.catkin:The path '/home/daemon888/my_ros2_ws/src/install/robot_description' in the environment variable CMAKE_PREFIX_PATH doesn't exist
+[17.307s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 4 installed packages in /home/daemon888/my_ros2_ws/install
+[17.329s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 438 installed packages in /opt/ros/humble
+[17.337s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[18.806s] Level 5:colcon.colcon_core.verb:set package 'robot_bringup' build argument 'cmake_args' from command line to 'None'
+[18.806s] Level 5:colcon.colcon_core.verb:set package 'robot_bringup' build argument 'cmake_target' from command line to 'None'
+[18.806s] Level 5:colcon.colcon_core.verb:set package 'robot_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[18.807s] Level 5:colcon.colcon_core.verb:set package 'robot_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[18.807s] Level 5:colcon.colcon_core.verb:set package 'robot_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[18.807s] Level 5:colcon.colcon_core.verb:set package 'robot_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[18.807s] Level 5:colcon.colcon_core.verb:set package 'robot_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[18.807s] Level 5:colcon.colcon_core.verb:set package 'robot_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[18.807s] Level 5:colcon.colcon_core.verb:set package 'robot_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[18.807s] DEBUG:colcon.colcon_core.verb:Building package 'robot_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/daemon888/my_ros2_ws/build/robot_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/daemon888/my_ros2_ws/install/robot_bringup', 'merge_install': False, 'path': '/home/daemon888/my_ros2_ws/src/robot_bringup', 'symlink_install': True, 'test_result_base': None}
+[18.808s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_args' from command line to 'None'
+[18.808s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_target' from command line to 'None'
+[18.808s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[18.808s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_clean_cache' from command line to 'False'
+[18.808s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_clean_first' from command line to 'False'
+[18.809s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'cmake_force_configure' from command line to 'False'
+[18.809s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'ament_cmake_args' from command line to 'None'
+[18.809s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'catkin_cmake_args' from command line to 'None'
+[18.809s] Level 5:colcon.colcon_core.verb:set package 'robot_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[18.809s] DEBUG:colcon.colcon_core.verb:Building package 'robot_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/daemon888/my_ros2_ws/build/robot_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/daemon888/my_ros2_ws/install/robot_description', 'merge_install': False, 'path': '/home/daemon888/my_ros2_ws/src/robot_description', 'symlink_install': True, 'test_result_base': None}
+[18.810s] Level 5:colcon.colcon_core.verb:set package 'robot_gazebo' build argument 'cmake_args' from command line to 'None'
+[18.810s] Level 5:colcon.colcon_core.verb:set package 'robot_gazebo' build argument 'cmake_target' from command line to 'None'
+[18.810s] Level 5:colcon.colcon_core.verb:set package 'robot_gazebo' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[18.810s] Level 5:colcon.colcon_core.verb:set package 'robot_gazebo' build argument 'cmake_clean_cache' from command line to 'False'
+[18.810s] Level 5:colcon.colcon_core.verb:set package 'robot_gazebo' build argument 'cmake_clean_first' from command line to 'False'
+[18.810s] Level 5:colcon.colcon_core.verb:set package 'robot_gazebo' build argument 'cmake_force_configure' from command line to 'False'
+[18.810s] Level 5:colcon.colcon_core.verb:set package 'robot_gazebo' build argument 'ament_cmake_args' from command line to 'None'
+[18.810s] Level 5:colcon.colcon_core.verb:set package 'robot_gazebo' build argument 'catkin_cmake_args' from command line to 'None'
+[18.810s] Level 5:colcon.colcon_core.verb:set package 'robot_gazebo' build argument 'catkin_skip_building_tests' from command line to 'False'
+[18.811s] DEBUG:colcon.colcon_core.verb:Building package 'robot_gazebo' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/daemon888/my_ros2_ws/build/robot_gazebo', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/daemon888/my_ros2_ws/install/robot_gazebo', 'merge_install': False, 'path': '/home/daemon888/my_ros2_ws/src/robot_gazebo', 'symlink_install': True, 'test_result_base': None}
+[18.811s] Level 5:colcon.colcon_core.verb:set package 'sllidar_ros2' build argument 'cmake_args' from command line to 'None'
+[18.812s] Level 5:colcon.colcon_core.verb:set package 'sllidar_ros2' build argument 'cmake_target' from command line to 'None'
+[18.812s] Level 5:colcon.colcon_core.verb:set package 'sllidar_ros2' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[18.812s] Level 5:colcon.colcon_core.verb:set package 'sllidar_ros2' build argument 'cmake_clean_cache' from command line to 'False'
+[18.812s] Level 5:colcon.colcon_core.verb:set package 'sllidar_ros2' build argument 'cmake_clean_first' from command line to 'False'
+[18.812s] Level 5:colcon.colcon_core.verb:set package 'sllidar_ros2' build argument 'cmake_force_configure' from command line to 'False'
+[18.812s] Level 5:colcon.colcon_core.verb:set package 'sllidar_ros2' build argument 'ament_cmake_args' from command line to 'None'
+[18.812s] Level 5:colcon.colcon_core.verb:set package 'sllidar_ros2' build argument 'catkin_cmake_args' from command line to 'None'
+[18.812s] Level 5:colcon.colcon_core.verb:set package 'sllidar_ros2' build argument 'catkin_skip_building_tests' from command line to 'False'
+[18.812s] DEBUG:colcon.colcon_core.verb:Building package 'sllidar_ros2' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/daemon888/my_ros2_ws/build/sllidar_ros2', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/daemon888/my_ros2_ws/install/sllidar_ros2', 'merge_install': False, 'path': '/home/daemon888/my_ros2_ws/src/sllidar_ros2', 'symlink_install': True, 'test_result_base': None}
+[18.813s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[18.854s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[18.856s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/daemon888/my_ros2_ws/src/robot_bringup' with build type 'ament_python'
+[18.856s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_bringup', 'ament_prefix_path')
+[18.886s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[18.887s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/daemon888/my_ros2_ws/install/robot_bringup/share/robot_bringup/hook/ament_prefix_path.ps1'
+[18.973s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/daemon888/my_ros2_ws/install/robot_bringup/share/robot_bringup/hook/ament_prefix_path.dsv'
+[18.975s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/daemon888/my_ros2_ws/install/robot_bringup/share/robot_bringup/hook/ament_prefix_path.sh'
+[19.017s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[19.017s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[19.113s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/daemon888/my_ros2_ws/src/robot_description' with build type 'ament_cmake'
+[19.114s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/daemon888/my_ros2_ws/src/robot_description'
+[19.115s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[19.115s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[19.148s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/daemon888/my_ros2_ws/src/robot_gazebo' with build type 'ament_cmake'
+[19.148s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/daemon888/my_ros2_ws/src/robot_gazebo'
+[19.149s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[19.149s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[19.205s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/daemon888/my_ros2_ws/src/sllidar_ros2' with build type 'ament_cmake'
+[19.205s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/daemon888/my_ros2_ws/src/sllidar_ros2'
+[19.206s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[19.206s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[20.398s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/daemon888/my_ros2_ws/src/robot_bringup'
+[20.399s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[20.400s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[21.113s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/daemon888/my_ros2_ws/build/robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/daemon888/my_ros2_ws/install/robot_bringup:/home/daemon888/my_ros2_ws/src/install/robot_bringup:/opt/ros/humble /usr/bin/cmake --build /home/daemon888/my_ros2_ws/build/robot_description -- -j4 -l4
+[21.564s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/daemon888/my_ros2_ws/build/robot_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/daemon888/my_ros2_ws/install/robot_bringup:/home/daemon888/my_ros2_ws/src/install/robot_bringup:/opt/ros/humble /usr/bin/cmake --build /home/daemon888/my_ros2_ws/build/robot_gazebo -- -j4 -l4
+[22.316s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/daemon888/my_ros2_ws/build/sllidar_ros2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/daemon888/my_ros2_ws/install/robot_bringup:/home/daemon888/my_ros2_ws/src/install/robot_bringup:/opt/ros/humble /usr/bin/cmake --build /home/daemon888/my_ros2_ws/build/sllidar_ros2 -- -j4 -l4
+[26.579s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/daemon888/my_ros2_ws/build/robot_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/daemon888/my_ros2_ws/install/robot_bringup:/home/daemon888/my_ros2_ws/src/install/robot_bringup:/opt/ros/humble /usr/bin/cmake --build /home/daemon888/my_ros2_ws/build/robot_gazebo -- -j4 -l4
+[27.417s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/daemon888/my_ros2_ws/build/robot_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/daemon888/my_ros2_ws/install/robot_bringup:/home/daemon888/my_ros2_ws/src/install/robot_bringup:/opt/ros/humble /usr/bin/cmake --install /home/daemon888/my_ros2_ws/build/robot_gazebo
+[27.453s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/daemon888/my_ros2_ws/build/robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/daemon888/my_ros2_ws/install/robot_bringup:/home/daemon888/my_ros2_ws/src/install/robot_bringup:/opt/ros/humble /usr/bin/cmake --build /home/daemon888/my_ros2_ws/build/robot_description -- -j4 -l4
+[27.786s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/daemon888/my_ros2_ws/build/robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/daemon888/my_ros2_ws/install/robot_bringup:/home/daemon888/my_ros2_ws/src/install/robot_bringup:/opt/ros/humble /usr/bin/cmake --install /home/daemon888/my_ros2_ws/build/robot_description
+[30.046s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/daemon888/my_ros2_ws/build/sllidar_ros2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/daemon888/my_ros2_ws/install/robot_bringup:/home/daemon888/my_ros2_ws/src/install/robot_bringup:/opt/ros/humble /usr/bin/cmake --build /home/daemon888/my_ros2_ws/build/sllidar_ros2 -- -j4 -l4
+[30.229s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/daemon888/my_ros2_ws/build/sllidar_ros2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/daemon888/my_ros2_ws/install/robot_bringup:/home/daemon888/my_ros2_ws/src/install/robot_bringup:/opt/ros/humble /usr/bin/cmake --install /home/daemon888/my_ros2_ws/build/sllidar_ros2
+[30.363s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_gazebo)
+[30.369s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/daemon888/my_ros2_ws/build/robot_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/daemon888/my_ros2_ws/install/robot_bringup:/home/daemon888/my_ros2_ws/src/install/robot_bringup:/opt/ros/humble /usr/bin/cmake --install /home/daemon888/my_ros2_ws/build/robot_gazebo
+[30.894s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/install/robot_gazebo' for CMake module files
+[31.104s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/install/robot_gazebo' for CMake config files
+[31.254s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_gazebo', 'cmake_prefix_path')
+[31.255s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/hook/cmake_prefix_path.ps1'
+[31.333s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/hook/cmake_prefix_path.dsv'
+[31.416s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/hook/cmake_prefix_path.sh'
+[31.487s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/install/robot_gazebo/bin'
+[31.487s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/install/robot_gazebo/lib/pkgconfig/robot_gazebo.pc'
+[31.488s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/install/robot_gazebo/lib/python3.10/site-packages'
+[31.488s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/install/robot_gazebo/bin'
+[31.489s] INFO:colcon.colcon_core.shell:Creating package script '/home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/package.ps1'
+[31.507s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/package.dsv'
+[31.513s] INFO:colcon.colcon_core.shell:Creating package script '/home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/package.sh'
+[31.590s] INFO:colcon.colcon_core.shell:Creating package script '/home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/package.bash'
+[31.646s] INFO:colcon.colcon_core.shell:Creating package script '/home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/package.zsh'
+[31.657s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/daemon888/my_ros2_ws/install/robot_gazebo/share/colcon-core/packages/robot_gazebo)
+[31.660s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_gazebo)
+[31.660s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/install/robot_gazebo' for CMake module files
+[31.662s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/install/robot_gazebo' for CMake config files
+[31.663s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_gazebo', 'cmake_prefix_path')
+[31.664s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/hook/cmake_prefix_path.ps1'
+[31.665s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/hook/cmake_prefix_path.dsv'
+[31.666s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/hook/cmake_prefix_path.sh'
+[31.668s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/install/robot_gazebo/bin'
+[31.668s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/install/robot_gazebo/lib/pkgconfig/robot_gazebo.pc'
+[31.669s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/install/robot_gazebo/lib/python3.10/site-packages'
+[31.670s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/install/robot_gazebo/bin'
+[31.671s] INFO:colcon.colcon_core.shell:Creating package script '/home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/package.ps1'
+[31.673s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/package.dsv'
+[31.674s] INFO:colcon.colcon_core.shell:Creating package script '/home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/package.sh'
+[31.676s] INFO:colcon.colcon_core.shell:Creating package script '/home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/package.bash'
+[31.677s] INFO:colcon.colcon_core.shell:Creating package script '/home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/package.zsh'
+[31.678s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/daemon888/my_ros2_ws/install/robot_gazebo/share/colcon-core/packages/robot_gazebo)
+[31.685s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_description)
+[31.686s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/install/robot_description' for CMake module files
+[31.690s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/install/robot_description' for CMake config files
+[31.692s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/daemon888/my_ros2_ws/build/robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/daemon888/my_ros2_ws/install/robot_bringup:/home/daemon888/my_ros2_ws/src/install/robot_bringup:/opt/ros/humble /usr/bin/cmake --install /home/daemon888/my_ros2_ws/build/robot_description
+[31.704s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_description', 'cmake_prefix_path')
+[31.705s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/hook/cmake_prefix_path.ps1'
+[31.748s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/hook/cmake_prefix_path.dsv'
+[31.750s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/hook/cmake_prefix_path.sh'
+[31.794s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/install/robot_description/bin'
+[31.794s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/install/robot_description/lib/pkgconfig/robot_description.pc'
+[31.795s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/install/robot_description/lib/python3.10/site-packages'
+[31.795s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/install/robot_description/bin'
+[31.796s] INFO:colcon.colcon_core.shell:Creating package script '/home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/package.ps1'
+[31.797s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/package.dsv'
+[31.799s] INFO:colcon.colcon_core.shell:Creating package script '/home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/package.sh'
+[31.800s] INFO:colcon.colcon_core.shell:Creating package script '/home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/package.bash'
+[31.802s] INFO:colcon.colcon_core.shell:Creating package script '/home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/package.zsh'
+[31.803s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/daemon888/my_ros2_ws/install/robot_description/share/colcon-core/packages/robot_description)
+[31.804s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_description)
+[31.805s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/install/robot_description' for CMake module files
+[31.807s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/install/robot_description' for CMake config files
+[31.809s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_description', 'cmake_prefix_path')
+[31.810s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/hook/cmake_prefix_path.ps1'
+[31.811s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/hook/cmake_prefix_path.dsv'
+[31.812s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/hook/cmake_prefix_path.sh'
+[31.814s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/install/robot_description/bin'
+[31.814s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/install/robot_description/lib/pkgconfig/robot_description.pc'
+[31.814s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/install/robot_description/lib/python3.10/site-packages'
+[31.815s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/install/robot_description/bin'
+[31.816s] INFO:colcon.colcon_core.shell:Creating package script '/home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/package.ps1'
+[31.818s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/package.dsv'
+[31.820s] INFO:colcon.colcon_core.shell:Creating package script '/home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/package.sh'
+[31.822s] INFO:colcon.colcon_core.shell:Creating package script '/home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/package.bash'
+[31.825s] INFO:colcon.colcon_core.shell:Creating package script '/home/daemon888/my_ros2_ws/install/robot_description/share/robot_description/package.zsh'
+[31.829s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/daemon888/my_ros2_ws/install/robot_description/share/colcon-core/packages/robot_description)
+[32.003s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(sllidar_ros2)
+[32.004s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/install/sllidar_ros2' for CMake module files
+[32.007s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/daemon888/my_ros2_ws/build/sllidar_ros2' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/daemon888/my_ros2_ws/install/robot_bringup:/home/daemon888/my_ros2_ws/src/install/robot_bringup:/opt/ros/humble /usr/bin/cmake --install /home/daemon888/my_ros2_ws/build/sllidar_ros2
+[32.037s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/install/sllidar_ros2' for CMake config files
+[32.156s] Level 1:colcon.colcon_core.shell:create_environment_hook('sllidar_ros2', 'cmake_prefix_path')
+[32.157s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/hook/cmake_prefix_path.ps1'
+[32.177s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/hook/cmake_prefix_path.dsv'
+[32.201s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/hook/cmake_prefix_path.sh'
+[32.205s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/install/sllidar_ros2/lib'
+[32.222s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/install/sllidar_ros2/bin'
+[32.223s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/install/sllidar_ros2/lib/pkgconfig/sllidar_ros2.pc'
+[32.223s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/install/sllidar_ros2/lib/python3.10/site-packages'
+[32.224s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/install/sllidar_ros2/bin'
+[32.225s] INFO:colcon.colcon_core.shell:Creating package script '/home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/package.ps1'
+[32.250s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/package.dsv'
+[32.251s] INFO:colcon.colcon_core.shell:Creating package script '/home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/package.sh'
+[32.305s] INFO:colcon.colcon_core.shell:Creating package script '/home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/package.bash'
+[32.307s] INFO:colcon.colcon_core.shell:Creating package script '/home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/package.zsh'
+[32.360s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/daemon888/my_ros2_ws/install/sllidar_ros2/share/colcon-core/packages/sllidar_ros2)
+[32.362s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(sllidar_ros2)
+[32.362s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/install/sllidar_ros2' for CMake module files
+[32.364s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/install/sllidar_ros2' for CMake config files
+[32.366s] Level 1:colcon.colcon_core.shell:create_environment_hook('sllidar_ros2', 'cmake_prefix_path')
+[32.367s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/hook/cmake_prefix_path.ps1'
+[32.368s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/hook/cmake_prefix_path.dsv'
+[32.369s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/hook/cmake_prefix_path.sh'
+[32.371s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/install/sllidar_ros2/lib'
+[32.372s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/install/sllidar_ros2/bin'
+[32.372s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/install/sllidar_ros2/lib/pkgconfig/sllidar_ros2.pc'
+[32.372s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/install/sllidar_ros2/lib/python3.10/site-packages'
+[32.373s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/install/sllidar_ros2/bin'
+[32.373s] INFO:colcon.colcon_core.shell:Creating package script '/home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/package.ps1'
+[32.375s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/package.dsv'
+[32.377s] INFO:colcon.colcon_core.shell:Creating package script '/home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/package.sh'
+[32.379s] INFO:colcon.colcon_core.shell:Creating package script '/home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/package.bash'
+[32.381s] INFO:colcon.colcon_core.shell:Creating package script '/home/daemon888/my_ros2_ws/install/sllidar_ros2/share/sllidar_ros2/package.zsh'
+[32.383s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/daemon888/my_ros2_ws/install/sllidar_ros2/share/colcon-core/packages/sllidar_ros2)
+[32.612s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/daemon888/my_ros2_ws/build/robot_bringup': PYTHONPATH=/home/daemon888/my_ros2_ws/build/robot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/daemon888/my_ros2_ws/install/robot_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/daemon888/my_ros2_ws/build/robot_bringup/build --no-deps symlink_data
+[34.507s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_bringup', 'pythonpath_develop')
+[34.508s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/daemon888/my_ros2_ws/build/robot_bringup' returned '0': PYTHONPATH=/home/daemon888/my_ros2_ws/build/robot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/daemon888/my_ros2_ws/install/robot_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/daemon888/my_ros2_ws/build/robot_bringup/build --no-deps symlink_data
+[34.509s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/daemon888/my_ros2_ws/build/robot_bringup/share/robot_bringup/hook/pythonpath_develop.ps1'
+[34.835s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/daemon888/my_ros2_ws/build/robot_bringup/share/robot_bringup/hook/pythonpath_develop.dsv'
+[34.837s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/daemon888/my_ros2_ws/build/robot_bringup/share/robot_bringup/hook/pythonpath_develop.sh'
+[34.840s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/install/robot_bringup' for CMake module files
+[34.842s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/install/robot_bringup' for CMake config files
+[35.558s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/install/robot_bringup/lib'
+[35.558s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/install/robot_bringup/bin'
+[35.558s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/install/robot_bringup/lib/pkgconfig/robot_bringup.pc'
+[35.559s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/install/robot_bringup/lib/python3.10/site-packages'
+[35.559s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_bringup', 'pythonpath')
+[35.560s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/daemon888/my_ros2_ws/install/robot_bringup/share/robot_bringup/hook/pythonpath.ps1'
+[35.621s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/daemon888/my_ros2_ws/install/robot_bringup/share/robot_bringup/hook/pythonpath.dsv'
+[35.623s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/daemon888/my_ros2_ws/install/robot_bringup/share/robot_bringup/hook/pythonpath.sh'
+[35.625s] Level 1:colcon.colcon_core.environment:checking '/home/daemon888/my_ros2_ws/install/robot_bringup/bin'
+[35.626s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_bringup)
+[35.627s] INFO:colcon.colcon_core.shell:Creating package script '/home/daemon888/my_ros2_ws/install/robot_bringup/share/robot_bringup/package.ps1'
+[35.629s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/daemon888/my_ros2_ws/install/robot_bringup/share/robot_bringup/package.dsv'
+[35.633s] INFO:colcon.colcon_core.shell:Creating package script '/home/daemon888/my_ros2_ws/install/robot_bringup/share/robot_bringup/package.sh'
+[35.636s] INFO:colcon.colcon_core.shell:Creating package script '/home/daemon888/my_ros2_ws/install/robot_bringup/share/robot_bringup/package.bash'
+[35.637s] INFO:colcon.colcon_core.shell:Creating package script '/home/daemon888/my_ros2_ws/install/robot_bringup/share/robot_bringup/package.zsh'
+[35.638s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/daemon888/my_ros2_ws/install/robot_bringup/share/colcon-core/packages/robot_bringup)
+[35.641s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[35.643s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[35.643s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[35.643s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[40.428s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[40.429s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[40.429s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[40.429s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[40.430s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.FileNotFound: Failed to connect to socket /run/user/1000/bus: No such file or directory
+[40.431s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[40.432s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/daemon888/my_ros2_ws/install/local_setup.ps1'
+[40.457s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/daemon888/my_ros2_ws/install/_local_setup_util_ps1.py'
+[40.508s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/daemon888/my_ros2_ws/install/setup.ps1'
+[40.528s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/daemon888/my_ros2_ws/install/local_setup.sh'
+[40.543s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/daemon888/my_ros2_ws/install/_local_setup_util_sh.py'
+[40.590s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/daemon888/my_ros2_ws/install/setup.sh'
+[40.633s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/daemon888/my_ros2_ws/install/local_setup.bash'
+[40.652s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/daemon888/my_ros2_ws/install/setup.bash'
+[40.694s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/daemon888/my_ros2_ws/install/local_setup.zsh'
+[40.741s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/daemon888/my_ros2_ws/install/setup.zsh'

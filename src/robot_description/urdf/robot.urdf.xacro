@@ -1,0 +1,218 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro" name="my_robot">
+
+	<!-- Properties -->
+	<xacro:property name="chassis_length" value=".25"/>
+	<xacro:property name="chassis_width" value=".18"/>
+	<xacro:property name="chassis_height" value=".03"/>
+	
+	<xacro:property name="chassis_x" value="0"/>
+	<xacro:property name="chassis_y" value="0"/>
+	<xacro:property name="chassis_z" value="0.03"/>
+	
+	<xacro:property name="second_base_x" value="0"/>
+	<xacro:property name="second_base_y" value="0"/>
+	<xacro:property name="second_base_z" value="0"/>
+	
+	<xacro:property name="third_base_x" value="0"/>
+	<xacro:property name="third_base_y" value="0"/>
+	<xacro:property name="third_base_z" value="0"/>
+
+	<xacro:property name="cube_holder_length" value=".05"/>
+	<xacro:property name="cube_holder_width" value=".05"/>
+	<xacro:property name="cube_holder_height" value=".05"/>
+	
+	<xacro:property name="camera_length" value=".04"/>
+	<xacro:property name="camera_width" value=".04"/>
+	<xacro:property name="camera_height" value=".04"/>
+
+	<xacro:property name="wheel_radius" value=".04"/>
+	<xacro:property name="wheel_length" value=".02"/>
+	<xacro:property name="wheel_mass" value=".1"/>
+	
+	<xacro:property name="lidar_radius" value=".03"/>
+	<xacro:property name="lidar_length" value=".05"/>
+
+	<xacro:include filename="$(find robot_description)/urdf/macros/wheel.xacro"/>
+	<xacro:include filename="$(find robot_description)/urdf/macros/cube_holder.xacro"/>
+	<xacro:include filename="$(find robot_description)/urdf/macros/lidar.xacro"/>
+	<xacro:include filename="$(find robot_description)/urdf/macros/camera.xacro"/>
+	<xacro:include filename="$(find robot_description)/urdf/macros/robot_gazebo.xacro"/>
+	<xacro:include filename="$(find robot_description)/urdf/macros/ros2_controls.xacro"/>
+
+	
+
+	<!-- Base link (Chassis) -->
+	<link name="base_link">
+
+		<visual>
+			<geometry>
+				<box size="${chassis_length} ${chassis_width} ${chassis_height}"/>		
+			</geometry>
+
+			<origin xyz="${chassis_x} ${chassis_y} ${chassis_z}"/>
+			
+			<material name="gray">
+				<color rgba=".5 .5 .5 1"/>
+			</material>
+		</visual>
+
+		<collision>
+			<geometry>
+				<box size="${chassis_length} ${chassis_width} ${chassis_height}"/>		
+			</geometry>
+			<origin xyz="${chassis_x} ${chassis_y} ${chassis_z}"/>
+		</collision>
+
+		<inertial>
+			<mass value="2.0"/>
+			<origin xyz="${chassis_x} ${chassis_y} ${chassis_z}"/>
+			<inertia ixx=".1" iyy=".1" izz=".1" ixy="0" ixz="0" iyz="0"/>
+		</inertial>
+
+	</link>
+
+	<!-- Base footprint link -->
+	<joint name="base_footprint_joint" type="fixed">
+		<parent link="base_link"/>
+		<child link="base_footprint"/>
+		<origin xyz="0 0 0" rpy="0 0 0"/>
+	</joint>
+
+	<link name='base_footprint'>
+	</link>
+
+
+	<!-- Wheels -->
+	<xacro:wheel name="front_left_wheel" x="0" y="0" z="0"/>
+	<joint name="front_left_wheel_joint" type="continuous">
+		<parent link="base_link"/>
+		<child link="front_left_wheel"/>
+		<origin xyz="0.125 0.1 0" rpy="0 0 0"/>
+		<axis xyz="0 1 0"/>
+	</joint>
+
+	<xacro:wheel name="front_right_wheel" x="0" y="0" z="0"/>
+	<joint name="front_right_wheel_joint" type="continuous">
+		<parent link="base_link"/>
+		<child link="front_right_wheel"/>
+		<origin xyz="0.125 -0.10  0" rpy="0 0 0"/>
+		<axis xyz="0 1 0"/>
+	</joint>
+
+	<xacro:wheel name="rear_left_wheel" x="0" y="0" z="0"/>
+	<joint name="rear_left_wheel_joint" type="continuous">
+		<parent link="base_link"/>
+		<child link="rear_left_wheel"/>
+		<origin xyz="-0.125 0.1 0" rpy="0 0 0"/>
+		<axis xyz="0 1 0"/>
+	</joint>
+
+	<xacro:wheel name="rear_right_wheel" x="0" y="0" z="0"/>
+	<joint name="rear_right_wheel_joint" type="continuous">
+		<parent link="base_link"/>
+		<child link="rear_right_wheel"/>
+		<origin xyz="-0.125 -0.1 0" rpy="0 0 0"/>
+		<axis xyz="0 1 0"/>
+	</joint>
+	
+	<link name="second_base_link">
+
+		<visual>
+			<geometry>
+				<box size="${chassis_length} ${chassis_width} ${chassis_height}"/>		
+			</geometry>
+
+			<origin xyz="${second_base_x} ${second_base_y} ${second_base_z}"/>
+			
+			<material name="gray">
+				<color rgba=".5 .5 .5 1"/>
+			</material>
+		</visual>
+
+		<collision>
+			<geometry>
+				<box size="${chassis_length} ${chassis_width} ${chassis_height}"/>		
+			</geometry>
+			<origin xyz="${second_base_x} ${second_base_y} ${second_base_z}"/>
+		</collision>
+
+		<inertial>
+			<mass value="2.0"/>
+			<origin xyz="${second_base_x} ${second_base_y} ${second_base_z}"/>
+			<inertia ixx=".1" iyy=".1" izz=".1" ixy="0" ixz="0" iyz="0"/>
+		</inertial>
+
+	</link>
+	<joint name="second_base_joint" type="fixed">
+		<parent link="base_link"/>
+		<child link="second_base_link"/>
+		<origin xyz="${second_base_x} ${second_base_y} .12" rpy="0 0 0"/>
+	</joint>
+
+
+	<!-- Cube holder -->
+	<xacro:cube_holder name="cube_holder" x="0" y="0" z="0"/>
+	<joint name="cube_holder_joint" type="fixed">
+		<parent link="second_base_link"/>
+		<child link="cube_holder"/>
+		<origin xyz="0.10 -0.065 0.04"/>
+	</joint>
+	
+	<!-- Camera -->
+	<xacro:camera name="camera" x="0.05" y="0" z="0.01"/>
+	<joint name="camera_joint" type="fixed">
+		<parent link="second_base_link"/>
+		<child link="camera"/>
+		<origin xyz="0.05 0 0.01"/>
+	</joint>
+	
+	<link name="third_base_link">
+
+		<visual>
+			<geometry>
+				<box size="0.07 0.07 0.01"/>		
+			</geometry>
+
+			<origin xyz="${third_base_x} ${third_base_y} ${third_base_z}"/>
+			
+			<material name="gray">
+				<color rgba=".5 .5 .5 1"/>
+			</material>
+		</visual>
+
+		<collision>
+			<geometry>
+				<box size="0.07 0.07 0.01"/>		
+			</geometry>
+			<origin xyz="${second_base_x} ${second_base_y} ${second_base_z}"/>
+		</collision>
+
+		<inertial>
+			<mass value="2.0"/>
+			<origin xyz="${third_base_x} ${third_base_y} ${third_base_z}"/>
+			<inertia ixx=".1" iyy=".1" izz=".1" ixy="0" ixz="0" iyz="0"/>
+		</inertial>
+
+	</link>
+	<joint name="third_base_joint" type="fixed">
+		<parent link="second_base_link"/>
+		<child link="third_base_link"/>
+		<origin xyz="${third_base_x} ${third_base_y} .06" rpy="0 0 0"/>
+	</joint>
+
+	<!-- LiDAR -->
+	<xacro:lidar name="lidar" x="0" y="0" z="0.01"/>
+	<joint name="lidar_joint" type="fixed">
+		<parent link="third_base_link"/>
+		<child link="lidar"/>:q
+		<origin xyz="0 0 0.01"/>
+	</joint>
+
+	<!-- Gazebo -->
+	<xacro:gazebo/>
+
+	<!-- ros2_controls -->
+	<!-- xacro:ros2_controls/ -->
+
+</robot>

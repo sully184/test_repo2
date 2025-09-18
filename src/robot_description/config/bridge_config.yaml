@@ -1,0 +1,23 @@
+- ros_topic_name: "/cmd_vel"
+  ros_type_name: "geometry_msgs/msg/Twist"
+  gz_topic_name: "/model/my_robot/cmd_vel"
+  gz_type_name: "ignition.msgs.Twist"
+  direction: BIDIRECTIONAL
+
+- ros_topic_name: "/odom"
+  ros_type_name: "nav_msgs/msg/Odometry"
+  gz_topic_name: "/model/my_robot/odom"
+  gz_type_name: "ignition.msgs.Odometry"
+  direction: BIDIRECTIONAL
+
+- ros_topic_name: "/lidar"
+  ros_type_name: "sensor_msgs/msg/LaserScan"
+  gz_topic_name: "/lidar"
+  gz_type_name: "ignition.msgs.LaserScan"
+  direction: BIDIRECTIONAL
+
+- ros_topic_name: "/camera"
+  ros_type_name: "sensor_msgs/msg/Image"
+  gz_topic_name: "/camera"
+  gz_type_name: "ignition.msgs.Image"
+  direction: BIDIRECTIONAL

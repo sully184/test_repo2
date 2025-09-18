@@ -1,0 +1,22 @@
+from launch import LaunchDescription
+from launch_ros.actions import Node
+from launch.actions import IncludeLaunchDescription
+from launch.actions import DeclareLaunchArgument
+from launch.substitutions import LaunchConfiguration
+from launch.launch_description_sources import PythonLaunchDescriptionSource
+from ament_index_python.packages import get_package_share_directory
+import os
+
+def generate_launch_description():
+	pkg_gazebo = get_package_share_directory('gazebo_ros')
+	pkg_my_robot = get_package_share_directory('robot_gazebo')	
+	default_world = os.path.join(pkg_my_robot, 'worlds', 'maze.sdf')
+	urdf = os.path.join(pkg_my_robot, 'urdf', 'robot_gazebo.urdf.xacro') 
+	world = LaunchConfiguration('world')
+
+	return LaunchDescription([
+		DeclareLaunchArgument('world', default_value=default_world, description='SDF world file'),
+		IncludeLaunchDescription(PythonLaunchDescriptionSource(os.path.join(pkg_gazebo, 'launch', 'gazebo.launch.py')), launch_arguments={"world": world}.items(),),
+		Node(package='gazebo_ros', executable='spawn_entity.py', arguments=['-entity', 'my_robot', '-file', urdf], output='screen')
+	])
+ 

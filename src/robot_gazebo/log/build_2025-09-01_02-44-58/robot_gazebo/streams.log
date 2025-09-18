@@ -1,0 +1,102 @@
+[0.281s] Invoking command in '/home/daemon888/my_ros2_ws/src/robot_gazebo/build/robot_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble /usr/bin/cmake /home/daemon888/my_ros2_ws/src/robot_gazebo -DCMAKE_INSTALL_PREFIX=/home/daemon888/my_ros2_ws/src/robot_gazebo/install/robot_gazebo
+[6.880s] -- The C compiler identification is GNU 11.4.0
+[11.374s] -- The CXX compiler identification is GNU 11.4.0
+[12.090s] -- Detecting C compiler ABI info
+[12.786s] -- Detecting C compiler ABI info - done
+[12.802s] -- Check for working C compiler: /usr/bin/cc - skipped
+[12.835s] -- Detecting C compile features
+[12.867s] -- Detecting C compile features - done
+[12.919s] -- Detecting CXX compiler ABI info
+[13.834s] -- Detecting CXX compiler ABI info - done
+[13.847s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[13.848s] -- Detecting CXX compile features
+[13.849s] -- Detecting CXX compile features - done
+[14.514s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[15.322s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[16.212s] -- Found gazebo_ros: 3.9.0 (/opt/ros/humble/share/gazebo_ros/cmake)
+[64.745s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[64.846s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[64.960s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[65.741s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[66.158s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[67.185s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[67.262s] -- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[69.001s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[69.815s] -- Looking for pthread.h
+[73.273s] -- Looking for pthread.h - found
+[73.290s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[73.753s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[73.779s] -- Found Threads: TRUE  
+[74.730s] -- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.2") 
+[74.733s] -- Checking for module 'bullet>=2.82'
+[75.083s] --   Found bullet, version 3.05
+[76.997s] -- Found fcl: /usr/include (found suitable version "0.7.0", minimum required is "0.5.0") 
+[77.506s] -- Found assimp: /usr/include (found version "5.2.0") 
+[78.227s] -- Found DART: /usr/include (Required is at least version "6.6") found components: dart 
+[78.566s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.40.0") found components: thread system filesystem program_options regex iostreams date_time 
+[80.429s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") 
+[80.619s] -- Looking for ignition-math6 -- found version 6.15.1
+[80.888s] -- Searching for dependencies of ignition-math6
+[80.945s] -- Looking for OGRE...
+[80.949s] -- OGRE_PREFIX_WATCH changed.
+[80.993s] -- Checking for module 'OGRE'
+[81.093s] --   Found OGRE, version 1.9.0
+[81.435s] -- Found Ogre Ghadamon (1.9.0)
+[85.040s] -- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so
+[85.086s] -- Looking for OGRE_Paging...
+[87.751s] -- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so
+[87.752s] -- Looking for OGRE_Terrain...
+[90.320s] -- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so
+[90.320s] -- Looking for OGRE_Property...
+[93.056s] -- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so
+[93.056s] -- Looking for OGRE_RTShaderSystem...
+[93.797s] -- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so
+[93.797s] -- Looking for OGRE_Volume...
+[94.532s] -- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so
+[94.532s] -- Looking for OGRE_Overlay...
+[95.273s] -- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so
+[146.515s] -- Looking for ignition-math6 -- found version 6.15.1
+[147.513s] -- Looking for ignition-transport8 -- found version 8.2.1
+[147.590s] -- Searching for dependencies of ignition-transport8
+[153.205s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") 
+[156.516s] -- Config-file not installed for ZeroMQ -- checking for pkg-config
+[156.795s] -- Checking for module 'libzmq >= 4'
+[157.130s] --   Found libzmq , version 4.3.4
+[157.224s] -- Found ZeroMQ: TRUE (Required is at least version "4") 
+[157.408s] -- Checking for module 'uuid'
+[157.485s] --   Found uuid, version 2.37.2
+[157.570s] -- Found UUID: TRUE  
+[157.743s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[157.744s] -- Searching for dependencies of ignition-msgs5
+[161.146s] -- Looking for ignition-math6 -- found version 6.15.1
+[161.182s] -- Checking for module 'tinyxml2'
+[161.264s] --   Found tinyxml2, version 9.0.0
+[161.416s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[161.486s] -- Looking for ignition-common3 -- found version 3.14.0
+[161.487s] -- Searching for dependencies of ignition-common3
+[161.609s] -- Looking for dlfcn.h - found
+[161.708s] -- Looking for libdl - found
+[161.711s] -- Found DL: TRUE  
+[162.002s] -- Found tinyobjloader: /usr/lib/x86_64-linux-gnu/cmake/tinyobjloader/tinyobjloader-config.cmake (found version "2.0.0") 
+[162.009s] -- Searching for <ignition-common3> component [graphics]
+[162.026s] -- Looking for ignition-common3-graphics -- found version 3.14.0
+[162.028s] -- Searching for dependencies of ignition-common3-graphics
+[162.028s] -- Looking for ignition-math6 -- found version 6.15.1
+[162.064s] -- Looking for ignition-fuel_tools4 -- found version 4.4.0
+[162.065s] -- Searching for dependencies of ignition-fuel_tools4
+[165.844s] -- Found CURL: /usr/lib/x86_64-linux-gnu/libcurl.so (found version "7.81.0")  
+[166.021s] -- Checking for module 'jsoncpp'
+[166.055s] --   Found jsoncpp, version 1.9.5
+[166.137s] -- Found JSONCPP: TRUE  
+[166.213s] -- Checking for module 'libzip'
+[166.301s] --   Found libzip, version 1.7.3
+[166.379s] -- Found ZIP: TRUE  
+[166.380s] -- Looking for ignition-common3 -- found version 3.14.0
+[166.381s] -- Looking for ignition-math6 -- found version 6.15.1
+[166.384s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[166.490s] -- Gazebo version: 11.10
+[166.491s] -- Checking for module 'tbb'
+[166.528s] --   Found tbb, version 2021.5.0
+[166.774s] -- Found xacro: 2.0.13 (/opt/ros/humble/share/xacro/cmake)
+[166.909s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[168.596s] Invoked command in '/home/daemon888/my_ros2_ws/src/robot_gazebo/build/robot_gazebo' returned '-2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble /usr/bin/cmake /home/daemon888/my_ros2_ws/src/robot_gazebo -DCMAKE_INSTALL_PREFIX=/home/daemon888/my_ros2_ws/src/robot_gazebo/install/robot_gazebo

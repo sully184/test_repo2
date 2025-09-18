@@ -1,0 +1,105 @@
+[1.167s] Invoking command in '/home/daemon888/my_ros2_ws/build/robot_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble /usr/bin/cmake /home/daemon888/my_ros2_ws/src/robot_gazebo -DCMAKE_INSTALL_PREFIX=/home/daemon888/my_ros2_ws/install/robot_gazebo
+[3.534s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[4.886s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[5.408s] -- Found gazebo_ros: 3.9.0 (/opt/ros/humble/share/gazebo_ros/cmake)
+[84.163s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[84.265s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[84.411s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[84.802s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[85.168s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[85.932s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[86.010s] -- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[86.409s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[88.284s] -- Found DART: /usr/include (Required is at least version "6.6") found components: dart 
+[89.637s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") 
+[89.740s] -- Looking for ignition-math6 -- found version 6.15.1
+[89.968s] -- Searching for dependencies of ignition-math6
+[90.025s] -- Looking for OGRE...
+[90.105s] -- Found Ogre Ghadamon (1.9.0)
+[90.130s] -- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so
+[90.198s] -- Looking for OGRE_Paging...
+[90.198s] -- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so
+[90.198s] -- Looking for OGRE_Terrain...
+[90.199s] -- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so
+[90.199s] -- Looking for OGRE_Property...
+[90.199s] -- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so
+[90.199s] -- Looking for OGRE_RTShaderSystem...
+[90.199s] -- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so
+[90.199s] -- Looking for OGRE_Volume...
+[90.200s] -- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so
+[90.200s] -- Looking for OGRE_Overlay...
+[90.200s] -- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so
+[134.587s] -- Looking for ignition-math6 -- found version 6.15.1
+[134.627s] -- Looking for ignition-transport8 -- found version 8.2.1
+[134.631s] -- Searching for dependencies of ignition-transport8
+[143.245s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found suitable version "3.12.4", minimum required is "3") 
+[146.673s] -- Config-file not installed for ZeroMQ -- checking for pkg-config
+[146.682s] -- Checking for module 'libzmq >= 4'
+[147.030s] --   Found libzmq , version 4.3.4
+[147.415s] -- Checking for module 'uuid'
+[147.556s] --   Found uuid, version 2.37.2
+[147.904s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[147.909s] -- Searching for dependencies of ignition-msgs5
+[151.375s] -- Looking for ignition-math6 -- found version 6.15.1
+[151.416s] -- Checking for module 'tinyxml2'
+[151.455s] --   Found tinyxml2, version 9.0.0
+[151.557s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[151.576s] -- Looking for ignition-common3 -- found version 3.14.0
+[151.577s] -- Searching for dependencies of ignition-common3
+[151.596s] -- Looking for dlfcn.h - found
+[151.597s] -- Looking for libdl - found
+[151.823s] -- Searching for <ignition-common3> component [graphics]
+[151.829s] -- Looking for ignition-common3-graphics -- found version 3.14.0
+[151.831s] -- Searching for dependencies of ignition-common3-graphics
+[151.835s] -- Looking for ignition-math6 -- found version 6.15.1
+[151.871s] -- Looking for ignition-fuel_tools4 -- found version 4.4.0
+[151.875s] -- Searching for dependencies of ignition-fuel_tools4
+[155.111s] -- Checking for module 'jsoncpp'
+[155.150s] --   Found jsoncpp, version 1.9.5
+[155.266s] -- Checking for module 'libzip'
+[155.346s] --   Found libzip, version 1.7.3
+[155.439s] -- Looking for ignition-common3 -- found version 3.14.0
+[155.439s] -- Looking for ignition-math6 -- found version 6.15.1
+[155.440s] -- Looking for ignition-msgs5 -- found version 5.8.1
+[155.513s] -- Gazebo version: 11.10
+[155.559s] -- Found xacro: 2.0.13 (/opt/ros/humble/share/xacro/cmake)
+[155.563s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[156.027s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[156.028s] -- Configured cppcheck include dirs: 
+[156.028s] -- Configured cppcheck exclude dirs and/or files: 
+[156.031s] -- Added test 'flake8' to check Python code syntax and style conventions
+[156.037s] -- Added test 'lint_cmake' to check CMake code style
+[156.041s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[156.064s] -- Added test 'uncrustify' to check C / C++ code style
+[156.065s] -- Configured uncrustify additional arguments: 
+[156.068s] -- Added test 'xmllint' to check XML markup files
+[156.096s] -- Configuring done
+[156.200s] -- Generating done
+[156.221s] -- Build files have been written to: /home/daemon888/my_ros2_ws/build/robot_gazebo
+[156.252s] Invoked command in '/home/daemon888/my_ros2_ws/build/robot_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble /usr/bin/cmake /home/daemon888/my_ros2_ws/src/robot_gazebo -DCMAKE_INSTALL_PREFIX=/home/daemon888/my_ros2_ws/install/robot_gazebo
+[156.256s] Invoking command in '/home/daemon888/my_ros2_ws/build/robot_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble /usr/bin/cmake --build /home/daemon888/my_ros2_ws/build/robot_gazebo -- -j4 -l4
+[156.362s] Invoked command in '/home/daemon888/my_ros2_ws/build/robot_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble /usr/bin/cmake --build /home/daemon888/my_ros2_ws/build/robot_gazebo -- -j4 -l4
+[156.367s] Invoking command in '/home/daemon888/my_ros2_ws/build/robot_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble /usr/bin/cmake --install /home/daemon888/my_ros2_ws/build/robot_gazebo
+[156.385s] -- Install configuration: ""
+[156.386s] -- Execute custom install script
+[156.388s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/ament_index/resource_index/package_run_dependencies/robot_gazebo
+[156.389s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/ament_index/resource_index/parent_prefix_path/robot_gazebo
+[156.389s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/environment/ament_prefix_path.sh
+[156.390s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/environment/ament_prefix_path.dsv
+[156.391s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/environment/path.sh
+[156.392s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/environment/path.dsv
+[156.393s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/local_setup.bash
+[156.393s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/local_setup.sh
+[156.394s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/local_setup.zsh
+[156.395s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/local_setup.dsv
+[156.395s] -- Symlinking: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/package.dsv
+[156.419s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/ament_index/resource_index/packages/robot_gazebo
+[156.419s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/cmake/robot_gazeboConfig.cmake
+[156.420s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/cmake/robot_gazeboConfig-version.cmake
+[156.420s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/package.xml
+[156.422s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/launch/gazebo.launch.py
+[156.423s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/launch/gazebo.launch.txt
+[156.429s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/launch/gazebo.txt
+[156.430s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/urdf/robot_gazebo.urdf.xacro
+[156.431s] -- Up-to-date symlink: /home/daemon888/my_ros2_ws/install/robot_gazebo/share/robot_gazebo/worlds/cones.sdf
+[156.436s] Invoked command in '/home/daemon888/my_ros2_ws/build/robot_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/daemon888/my_ros2_ws/install/robot_bringup:/opt/ros/humble /usr/bin/cmake --install /home/daemon888/my_ros2_ws/build/robot_gazebo

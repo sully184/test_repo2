@@ -1,0 +1,16 @@
+[6.906s] Invoking command in '/home/daemon888/my_ros2_ws/build/robot_bringup': PYTHONPATH=/home/daemon888/my_ros2_ws/build/robot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/daemon888/my_ros2_ws/install/robot_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/daemon888/my_ros2_ws/build/robot_bringup/build --no-deps symlink_data
+[7.916s] running develop
+[8.628s] running egg_info
+[8.628s] writing robot_bringup.egg-info/PKG-INFO
+[8.644s] writing dependency_links to robot_bringup.egg-info/dependency_links.txt
+[8.645s] writing entry points to robot_bringup.egg-info/entry_points.txt
+[8.646s] writing requirements to robot_bringup.egg-info/requires.txt
+[8.647s] writing top-level names to robot_bringup.egg-info/top_level.txt
+[8.652s] reading manifest file 'robot_bringup.egg-info/SOURCES.txt'
+[8.674s] writing manifest file 'robot_bringup.egg-info/SOURCES.txt'
+[8.679s] running build_ext
+[8.679s] Creating /home/daemon888/my_ros2_ws/install/robot_bringup/lib/python3.10/site-packages/robot-bringup.egg-link (link to .)
+[8.682s] 
+[8.682s] Installed /home/daemon888/my_ros2_ws/build/robot_bringup
+[8.682s] running symlink_data
+[8.772s] Invoked command in '/home/daemon888/my_ros2_ws/build/robot_bringup' returned '0': PYTHONPATH=/home/daemon888/my_ros2_ws/build/robot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/daemon888/my_ros2_ws/install/robot_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/daemon888/my_ros2_ws/build/robot_bringup/build --no-deps symlink_data
